@@ -1,0 +1,9528 @@
+{
+  "train_0001": {
+    "group": "G04",
+    "eo_count": 4,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 1
+    },
+    "fold": 2,
+    "subcluster": "G04_c15"
+  },
+  "train_0002": {
+    "group": "G04",
+    "eo_count": 5,
+    "ir_count": 14,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G04_c20"
+  },
+  "train_0003": {
+    "group": "G01",
+    "eo_count": 10,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G01_c13"
+  },
+  "train_0004": {
+    "group": "G04",
+    "eo_count": 8,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 2,
+      "hs_module_crack": 1
+    },
+    "fold": 0,
+    "subcluster": "G04_c23"
+  },
+  "train_0005": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 97,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 0,
+    "subcluster": "G02_c20"
+  },
+  "train_0006": {
+    "group": "G01",
+    "eo_count": 6,
+    "ir_count": 9,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G01_c20"
+  },
+  "train_0007": {
+    "group": "G07",
+    "eo_count": 6,
+    "ir_count": 3,
+    "cats": {
+      "crack_impact": 1
+    },
+    "fold": 2,
+    "subcluster": "G07_c03"
+  },
+  "train_0008": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 96,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 0,
+    "subcluster": "G02_c09"
+  },
+  "train_0009": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 96,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 2,
+    "subcluster": "G02_c00"
+  },
+  "train_0010": {
+    "group": "G04",
+    "eo_count": 8,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 1
+    },
+    "fold": 2,
+    "subcluster": "G04_c00"
+  },
+  "train_0011": {
+    "group": "G02",
+    "eo_count": 80,
+    "ir_count": 64,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 1,
+    "subcluster": "G02_c06"
+  },
+  "train_0012": {
+    "group": "G10",
+    "eo_count": 11,
+    "ir_count": 7,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G10_all"
+  },
+  "train_0013": {
+    "group": "G10",
+    "eo_count": 9,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G10_all"
+  },
+  "train_0014": {
+    "group": "G04",
+    "eo_count": 8,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 1
+    },
+    "fold": 2,
+    "subcluster": "G04_c00"
+  },
+  "train_0015": {
+    "group": "G01",
+    "eo_count": 12,
+    "ir_count": 10,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G01_c20"
+  },
+  "train_0016": {
+    "group": "G07",
+    "eo_count": 6,
+    "ir_count": 6,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G07_c00"
+  },
+  "train_0017": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 64,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 2,
+    "subcluster": "G02_c07"
+  },
+  "train_0018": {
+    "group": "G01",
+    "eo_count": 5,
+    "ir_count": 4,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G01_c18"
+  },
+  "train_0019": {
+    "group": "G04",
+    "eo_count": 5,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 1
+    },
+    "fold": 3,
+    "subcluster": "G04_c12"
+  },
+  "train_0020": {
+    "group": "G09",
+    "eo_count": 90,
+    "ir_count": 90,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G09_all"
+  },
+  "train_0021": {
+    "group": "G01",
+    "eo_count": 11,
+    "ir_count": 10,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G01_c10"
+  },
+  "train_0022": {
+    "group": "G04",
+    "eo_count": 10,
+    "ir_count": 10,
+    "cats": {
+      "crack_conductive": 2,
+      "hs_module_crack": 1
+    },
+    "fold": 3,
+    "subcluster": "G04_c17"
+  },
+  "train_0023": {
+    "group": "G12",
+    "eo_count": 66,
+    "ir_count": 66,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G12_all"
+  },
+  "train_0024": {
+    "group": "G01",
+    "eo_count": 8,
+    "ir_count": 4,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G01_c19"
+  },
+  "train_0025": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 96,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 0,
+    "subcluster": "G02_c09"
+  },
+  "train_0026": {
+    "group": "G09",
+    "eo_count": 90,
+    "ir_count": 78,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G09_all"
+  },
+  "train_0027": {
+    "group": "G09",
+    "eo_count": 90,
+    "ir_count": 90,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G09_all"
+  },
+  "train_0028": {
+    "group": "G04",
+    "eo_count": 8,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 1
+    },
+    "fold": 2,
+    "subcluster": "G04_c00"
+  },
+  "train_0029": {
+    "group": "G04",
+    "eo_count": 5,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 1
+    },
+    "fold": 3,
+    "subcluster": "G04_c12"
+  },
+  "train_0030": {
+    "group": "G04",
+    "eo_count": 10,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G04_c01"
+  },
+  "train_0031": {
+    "group": "G01",
+    "eo_count": 9,
+    "ir_count": 3,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G01_c02"
+  },
+  "train_0032": {
+    "group": "G07",
+    "eo_count": 8,
+    "ir_count": 4,
+    "cats": {
+      "crack_impact": 1
+    },
+    "fold": 1,
+    "subcluster": "G07_c08"
+  },
+  "train_0033": {
+    "group": "G04",
+    "eo_count": 8,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 1
+    },
+    "fold": 2,
+    "subcluster": "G04_c00"
+  },
+  "train_0034": {
+    "group": "G04",
+    "eo_count": 4,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G04_c06"
+  },
+  "train_0035": {
+    "group": "G11",
+    "eo_count": 27,
+    "ir_count": 18,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G11_all"
+  },
+  "train_0036": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 81,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 3,
+    "subcluster": "G02_c02"
+  },
+  "train_0037": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 96,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 3,
+    "subcluster": "G02_c11"
+  },
+  "train_0038": {
+    "group": "G01",
+    "eo_count": 8,
+    "ir_count": 5,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G01_c03"
+  },
+  "train_0039": {
+    "group": "G04",
+    "eo_count": 5,
+    "ir_count": 15,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G04_c20"
+  },
+  "train_0040": {
+    "group": "G04",
+    "eo_count": 8,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 1
+    },
+    "fold": 2,
+    "subcluster": "G04_c00"
+  },
+  "train_0041": {
+    "group": "G10",
+    "eo_count": 7,
+    "ir_count": 6,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G10_all"
+  },
+  "train_0042": {
+    "group": "G11",
+    "eo_count": 23,
+    "ir_count": 18,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G11_all"
+  },
+  "train_0043": {
+    "group": "G04",
+    "eo_count": 5,
+    "ir_count": 12,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G04_c01"
+  },
+  "train_0044": {
+    "group": "G07",
+    "eo_count": 3,
+    "ir_count": 3,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G07_c16"
+  },
+  "train_0045": {
+    "group": "G07",
+    "eo_count": 6,
+    "ir_count": 6,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G07_c00"
+  },
+  "train_0046": {
+    "group": "G04",
+    "eo_count": 10,
+    "ir_count": 10,
+    "cats": {
+      "crack_conductive": 2,
+      "hs_module_crack": 1
+    },
+    "fold": 0,
+    "subcluster": "G04_c05"
+  },
+  "train_0047": {
+    "group": "G03",
+    "eo_count": 27,
+    "ir_count": 16,
+    "cats": {
+      "hs_diode_string": 2
+    },
+    "fold": 2,
+    "subcluster": "G03_c02"
+  },
+  "train_0048": {
+    "group": "G12",
+    "eo_count": 66,
+    "ir_count": 66,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G12_all"
+  },
+  "train_0049": {
+    "group": "G07",
+    "eo_count": 6,
+    "ir_count": 3,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G07_c18"
+  },
+  "train_0050": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 97,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 3,
+    "subcluster": "G02_c01"
+  },
+  "train_0051": {
+    "group": "G01",
+    "eo_count": 8,
+    "ir_count": 4,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G01_c00"
+  },
+  "train_0052": {
+    "group": "G04",
+    "eo_count": 10,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 2,
+      "hs_module_crack": 1
+    },
+    "fold": 1,
+    "subcluster": "G04_c02"
+  },
+  "train_0053": {
+    "group": "G01",
+    "eo_count": 5,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G01_c12"
+  },
+  "train_0054": {
+    "group": "G04",
+    "eo_count": 5,
+    "ir_count": 10,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G04_c20"
+  },
+  "train_0055": {
+    "group": "G04",
+    "eo_count": 10,
+    "ir_count": 10,
+    "cats": {
+      "crack_conductive": 2,
+      "hs_module_crack": 1
+    },
+    "fold": 3,
+    "subcluster": "G04_c17"
+  },
+  "train_0056": {
+    "group": "G04",
+    "eo_count": 8,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 1
+    },
+    "fold": 2,
+    "subcluster": "G04_c00"
+  },
+  "train_0057": {
+    "group": "G01",
+    "eo_count": 8,
+    "ir_count": 4,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G01_c00"
+  },
+  "train_0058": {
+    "group": "G07",
+    "eo_count": 4,
+    "ir_count": 6,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G07_c09"
+  },
+  "train_0059": {
+    "group": "G05",
+    "eo_count": 32,
+    "ir_count": 32,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G05_all"
+  },
+  "train_0060": {
+    "group": "G01",
+    "eo_count": 5,
+    "ir_count": 4,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G01_c01"
+  },
+  "train_0061": {
+    "group": "G01",
+    "eo_count": 10,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G01_c01"
+  },
+  "train_0062": {
+    "group": "G12",
+    "eo_count": 66,
+    "ir_count": 66,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G12_all"
+  },
+  "train_0063": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 96,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 0,
+    "subcluster": "G02_c09"
+  },
+  "train_0064": {
+    "group": "G01",
+    "eo_count": 5,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G01_c08"
+  },
+  "train_0065": {
+    "group": "G04",
+    "eo_count": 10,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 2,
+      "hs_module_crack": 1
+    },
+    "fold": 1,
+    "subcluster": "G04_c02"
+  },
+  "train_0066": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 72,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 0,
+    "subcluster": "G02_c17"
+  },
+  "train_0067": {
+    "group": "G01",
+    "eo_count": 9,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G01_c17"
+  },
+  "train_0068": {
+    "group": "G01",
+    "eo_count": 11,
+    "ir_count": 10,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G01_c10"
+  },
+  "train_0069": {
+    "group": "G08",
+    "eo_count": 90,
+    "ir_count": 66,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G08_all"
+  },
+  "train_0070": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 98,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 3,
+    "subcluster": "G02_c23"
+  },
+  "train_0071": {
+    "group": "G04",
+    "eo_count": 5,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G04_c06"
+  },
+  "train_0072": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 96,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 0,
+    "subcluster": "G02_c09"
+  },
+  "train_0073": {
+    "group": "G01",
+    "eo_count": 10,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G01_c08"
+  },
+  "train_0074": {
+    "group": "G04",
+    "eo_count": 6,
+    "ir_count": 6,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G04_c09"
+  },
+  "train_0075": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 96,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 3,
+    "subcluster": "G02_c11"
+  },
+  "train_0076": {
+    "group": "G07",
+    "eo_count": 6,
+    "ir_count": 6,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G07_c00"
+  },
+  "train_0077": {
+    "group": "G04",
+    "eo_count": 9,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 2,
+      "hs_module_crack": 1
+    },
+    "fold": 0,
+    "subcluster": "G04_c14"
+  },
+  "train_0078": {
+    "group": "G12",
+    "eo_count": 66,
+    "ir_count": 66,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G12_all"
+  },
+  "train_0079": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 72,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 0,
+    "subcluster": "G02_c13"
+  },
+  "train_0080": {
+    "group": "G04",
+    "eo_count": 5,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 1
+    },
+    "fold": 2,
+    "subcluster": "G04_c04"
+  },
+  "train_0081": {
+    "group": "G04",
+    "eo_count": 8,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 2,
+      "hs_module_crack": 1
+    },
+    "fold": 0,
+    "subcluster": "G04_c23"
+  },
+  "train_0082": {
+    "group": "G01",
+    "eo_count": 5,
+    "ir_count": 3,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G01_c02"
+  },
+  "train_0083": {
+    "group": "G08",
+    "eo_count": 84,
+    "ir_count": 66,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G08_all"
+  },
+  "train_0084": {
+    "group": "G02",
+    "eo_count": 72,
+    "ir_count": 48,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 3,
+    "subcluster": "G02_c16"
+  },
+  "train_0085": {
+    "group": "G04",
+    "eo_count": 8,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 1
+    },
+    "fold": 2,
+    "subcluster": "G04_c00"
+  },
+  "train_0086": {
+    "group": "G04",
+    "eo_count": 10,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 2,
+      "hs_module_crack": 1
+    },
+    "fold": 1,
+    "subcluster": "G04_c02"
+  },
+  "train_0087": {
+    "group": "G04",
+    "eo_count": 10,
+    "ir_count": 10,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G04_c20"
+  },
+  "train_0088": {
+    "group": "G04",
+    "eo_count": 9,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 2,
+      "hs_module_crack": 1
+    },
+    "fold": 0,
+    "subcluster": "G04_c14"
+  },
+  "train_0089": {
+    "group": "G04",
+    "eo_count": 5,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 1
+    },
+    "fold": 3,
+    "subcluster": "G04_c12"
+  },
+  "train_0090": {
+    "group": "G03",
+    "eo_count": 20,
+    "ir_count": 16,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G03_c01"
+  },
+  "train_0091": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 72,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 1,
+    "subcluster": "G02_c08"
+  },
+  "train_0092": {
+    "group": "G04",
+    "eo_count": 6,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 1
+    },
+    "fold": 3,
+    "subcluster": "G04_c10"
+  },
+  "train_0093": {
+    "group": "G01",
+    "eo_count": 5,
+    "ir_count": 4,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G01_c01"
+  },
+  "train_0094": {
+    "group": "G04",
+    "eo_count": 8,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 1
+    },
+    "fold": 3,
+    "subcluster": "G04_c11"
+  },
+  "train_0095": {
+    "group": "G02",
+    "eo_count": 64,
+    "ir_count": 48,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 1,
+    "subcluster": "G02_c05"
+  },
+  "train_0096": {
+    "group": "G01",
+    "eo_count": 11,
+    "ir_count": 9,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G01_c10"
+  },
+  "train_0097": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 96,
+    "cats": {
+      "hs_cell_crack": 1
+    },
+    "fold": 3,
+    "subcluster": "G02_c01"
+  },
+  "train_0098": {
+    "group": "G11",
+    "eo_count": 23,
+    "ir_count": 15,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G11_all"
+  },
+  "train_0099": {
+    "group": "G03",
+    "eo_count": 40,
+    "ir_count": 33,
+    "cats": {
+      "hs_diode_string": 1
+    },
+    "fold": 0,
+    "subcluster": "G03_c00"
+  },
+  "train_0100": {
+    "group": "G01",
+    "eo_count": 8,
+    "ir_count": 6,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G01_c07"
+  },
+  "train_0101": {
+    "group": "G10",
+    "eo_count": 11,
+    "ir_count": 11,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G10_all"
+  },
+  "train_0102": {
+    "group": "G01",
+    "eo_count": 10,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G01_c04"
+  },
+  "train_0103": {
+    "group": "G04",
+    "eo_count": 5,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 1
+    },
+    "fold": 3,
+    "subcluster": "G04_c12"
+  },
+  "train_0104": {
+    "group": "G01",
+    "eo_count": 5,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G01_c13"
+  },
+  "train_0105": {
+    "group": "G01",
+    "eo_count": 10,
+    "ir_count": 9,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G01_c22"
+  },
+  "train_0106": {
+    "group": "G01",
+    "eo_count": 5,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G01_c01"
+  },
+  "train_0107": {
+    "group": "G01",
+    "eo_count": 10,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G01_c08"
+  },
+  "train_0108": {
+    "group": "G01",
+    "eo_count": 5,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G01_c12"
+  },
+  "train_0109": {
+    "group": "G01",
+    "eo_count": 11,
+    "ir_count": 9,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G01_c09"
+  },
+  "train_0110": {
+    "group": "G01",
+    "eo_count": 8,
+    "ir_count": 4,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G01_c05"
+  },
+  "train_0111": {
+    "group": "G03",
+    "eo_count": 24,
+    "ir_count": 21,
+    "cats": {
+      "hs_diode_string": 2
+    },
+    "fold": 1,
+    "subcluster": "G03_c04"
+  },
+  "train_0112": {
+    "group": "G01",
+    "eo_count": 11,
+    "ir_count": 10,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G01_c10"
+  },
+  "train_0113": {
+    "group": "G12",
+    "eo_count": 66,
+    "ir_count": 66,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G12_all"
+  },
+  "train_0114": {
+    "group": "G10",
+    "eo_count": 7,
+    "ir_count": 6,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G10_all"
+  },
+  "train_0115": {
+    "group": "G01",
+    "eo_count": 5,
+    "ir_count": 5,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G01_c15"
+  },
+  "train_0116": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 72,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 1,
+    "subcluster": "G02_c08"
+  },
+  "train_0117": {
+    "group": "G03",
+    "eo_count": 24,
+    "ir_count": 21,
+    "cats": {
+      "hs_diode_string": 2
+    },
+    "fold": 1,
+    "subcluster": "G03_c04"
+  },
+  "train_0118": {
+    "group": "G04",
+    "eo_count": 5,
+    "ir_count": 9,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G04_c06"
+  },
+  "train_0119": {
+    "group": "G04",
+    "eo_count": 6,
+    "ir_count": 6,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G04_c19"
+  },
+  "train_0120": {
+    "group": "G04",
+    "eo_count": 5,
+    "ir_count": 10,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_cell_crack": 1
+    },
+    "fold": 0,
+    "subcluster": "G04_c05"
+  },
+  "train_0121": {
+    "group": "G03",
+    "eo_count": 24,
+    "ir_count": 18,
+    "cats": {
+      "hs_diode_string": 2
+    },
+    "fold": 2,
+    "subcluster": "G03_c02"
+  },
+  "train_0122": {
+    "group": "G01",
+    "eo_count": 6,
+    "ir_count": 9,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G01_c21"
+  },
+  "train_0123": {
+    "group": "G01",
+    "eo_count": 6,
+    "ir_count": 3,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G01_c00"
+  },
+  "train_0124": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 96,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 3,
+    "subcluster": "G02_c01"
+  },
+  "train_0125": {
+    "group": "G11",
+    "eo_count": 20,
+    "ir_count": 15,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G11_all"
+  },
+  "train_0126": {
+    "group": "G01",
+    "eo_count": 11,
+    "ir_count": 10,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G01_c10"
+  },
+  "train_0127": {
+    "group": "G04",
+    "eo_count": 10,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 2,
+      "hs_module_crack": 1
+    },
+    "fold": 1,
+    "subcluster": "G04_c02"
+  },
+  "train_0128": {
+    "group": "G01",
+    "eo_count": 10,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G01_c23"
+  },
+  "train_0129": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 72,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 1,
+    "subcluster": "G02_c08"
+  },
+  "train_0130": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 96,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 2,
+    "subcluster": "G02_c00"
+  },
+  "train_0131": {
+    "group": "G04",
+    "eo_count": 10,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 2,
+      "hs_module_crack": 1
+    },
+    "fold": 1,
+    "subcluster": "G04_c02"
+  },
+  "train_0132": {
+    "group": "G07",
+    "eo_count": 4,
+    "ir_count": 4,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G07_c01"
+  },
+  "train_0133": {
+    "group": "G01",
+    "eo_count": 8,
+    "ir_count": 4,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G01_c00"
+  },
+  "train_0134": {
+    "group": "G12",
+    "eo_count": 66,
+    "ir_count": 66,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G12_all"
+  },
+  "train_0135": {
+    "group": "G04",
+    "eo_count": 8,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 1
+    },
+    "fold": 2,
+    "subcluster": "G04_c00"
+  },
+  "train_0136": {
+    "group": "G01",
+    "eo_count": 11,
+    "ir_count": 10,
+    "cats": {
+      "crack_surface": 1
+    },
+    "fold": 2,
+    "subcluster": "G01_c16"
+  },
+  "train_0137": {
+    "group": "G01",
+    "eo_count": 10,
+    "ir_count": 8,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 2,
+    "subcluster": "G01_c18"
+  },
+  "train_0138": {
+    "group": "G10",
+    "eo_count": 9,
+    "ir_count": 9,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G10_all"
+  },
+  "train_0139": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 96,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 3,
+    "subcluster": "G02_c11"
+  },
+  "train_0140": {
+    "group": "G01",
+    "eo_count": 10,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G01_c23"
+  },
+  "train_0141": {
+    "group": "G12",
+    "eo_count": 66,
+    "ir_count": 66,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G12_all"
+  },
+  "train_0142": {
+    "group": "G09",
+    "eo_count": 90,
+    "ir_count": 90,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G09_all"
+  },
+  "train_0143": {
+    "group": "G10",
+    "eo_count": 8,
+    "ir_count": 6,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G10_all"
+  },
+  "train_0144": {
+    "group": "G04",
+    "eo_count": 9,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 2,
+      "hs_module_crack": 1
+    },
+    "fold": 0,
+    "subcluster": "G04_c14"
+  },
+  "train_0145": {
+    "group": "G04",
+    "eo_count": 5,
+    "ir_count": 10,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G04_c20"
+  },
+  "train_0146": {
+    "group": "G04",
+    "eo_count": 5,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 1
+    },
+    "fold": 3,
+    "subcluster": "G04_c12"
+  },
+  "train_0147": {
+    "group": "G06",
+    "eo_count": 128,
+    "ir_count": 88,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G06_all"
+  },
+  "train_0148": {
+    "group": "G04",
+    "eo_count": 10,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 2,
+      "hs_module_crack": 1
+    },
+    "fold": 1,
+    "subcluster": "G04_c02"
+  },
+  "train_0149": {
+    "group": "G04",
+    "eo_count": 6,
+    "ir_count": 6,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G04_c19"
+  },
+  "train_0150": {
+    "group": "G02",
+    "eo_count": 64,
+    "ir_count": 48,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 1,
+    "subcluster": "G02_c05"
+  },
+  "train_0151": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 96,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 2,
+    "subcluster": "G02_c00"
+  },
+  "train_0152": {
+    "group": "G04",
+    "eo_count": 8,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 1
+    },
+    "fold": 2,
+    "subcluster": "G04_c00"
+  },
+  "train_0153": {
+    "group": "G01",
+    "eo_count": 5,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G01_c01"
+  },
+  "train_0154": {
+    "group": "G04",
+    "eo_count": 10,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 2,
+      "hs_module_crack": 1
+    },
+    "fold": 1,
+    "subcluster": "G04_c02"
+  },
+  "train_0155": {
+    "group": "G04",
+    "eo_count": 10,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 2,
+      "hs_module_crack": 1
+    },
+    "fold": 1,
+    "subcluster": "G04_c02"
+  },
+  "train_0156": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 96,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 3,
+    "subcluster": "G02_c01"
+  },
+  "train_0157": {
+    "group": "G11",
+    "eo_count": 21,
+    "ir_count": 15,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G11_all"
+  },
+  "train_0158": {
+    "group": "G11",
+    "eo_count": 21,
+    "ir_count": 15,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G11_all"
+  },
+  "train_0159": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 96,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 3,
+    "subcluster": "G02_c01"
+  },
+  "train_0160": {
+    "group": "G04",
+    "eo_count": 8,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 1
+    },
+    "fold": 2,
+    "subcluster": "G04_c00"
+  },
+  "train_0161": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 96,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 3,
+    "subcluster": "G02_c11"
+  },
+  "train_0162": {
+    "group": "G01",
+    "eo_count": 11,
+    "ir_count": 10,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G01_c09"
+  },
+  "train_0163": {
+    "group": "G04",
+    "eo_count": 5,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G04_c13"
+  },
+  "train_0164": {
+    "group": "G04",
+    "eo_count": 8,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 1
+    },
+    "fold": 2,
+    "subcluster": "G04_c00"
+  },
+  "train_0165": {
+    "group": "G10",
+    "eo_count": 3,
+    "ir_count": 2,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G10_all"
+  },
+  "train_0166": {
+    "group": "G04",
+    "eo_count": 9,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 2,
+      "hs_module_crack": 1
+    },
+    "fold": 0,
+    "subcluster": "G04_c14"
+  },
+  "train_0167": {
+    "group": "G01",
+    "eo_count": 5,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G01_c18"
+  },
+  "train_0168": {
+    "group": "G01",
+    "eo_count": 6,
+    "ir_count": 3,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G01_c00"
+  },
+  "train_0169": {
+    "group": "G12",
+    "eo_count": 66,
+    "ir_count": 66,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G12_all"
+  },
+  "train_0170": {
+    "group": "G01",
+    "eo_count": 10,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G01_c13"
+  },
+  "train_0171": {
+    "group": "G01",
+    "eo_count": 11,
+    "ir_count": 9,
+    "cats": {
+      "crack_surface": 1
+    },
+    "fold": 3,
+    "subcluster": "G01_c10"
+  },
+  "train_0172": {
+    "group": "G01",
+    "eo_count": 5,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G01_c18"
+  },
+  "train_0173": {
+    "group": "G01",
+    "eo_count": 5,
+    "ir_count": 4,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G01_c13"
+  },
+  "train_0174": {
+    "group": "G01",
+    "eo_count": 10,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G01_c04"
+  },
+  "train_0175": {
+    "group": "G05",
+    "eo_count": 32,
+    "ir_count": 40,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G05_all"
+  },
+  "train_0176": {
+    "group": "G01",
+    "eo_count": 7,
+    "ir_count": 4,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G01_c03"
+  },
+  "train_0177": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 72,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 1,
+    "subcluster": "G02_c08"
+  },
+  "train_0178": {
+    "group": "G01",
+    "eo_count": 9,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G01_c17"
+  },
+  "train_0179": {
+    "group": "G04",
+    "eo_count": 8,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 1
+    },
+    "fold": 2,
+    "subcluster": "G04_c00"
+  },
+  "train_0180": {
+    "group": "G10",
+    "eo_count": 9,
+    "ir_count": 9,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G10_all"
+  },
+  "train_0181": {
+    "group": "G01",
+    "eo_count": 11,
+    "ir_count": 9,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G01_c10"
+  },
+  "train_0182": {
+    "group": "G10",
+    "eo_count": 12,
+    "ir_count": 12,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G10_all"
+  },
+  "train_0183": {
+    "group": "G01",
+    "eo_count": 10,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G01_c23"
+  },
+  "train_0184": {
+    "group": "G10",
+    "eo_count": 11,
+    "ir_count": 9,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G10_all"
+  },
+  "train_0185": {
+    "group": "G10",
+    "eo_count": 4,
+    "ir_count": 3,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G10_all"
+  },
+  "train_0186": {
+    "group": "G04",
+    "eo_count": 8,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 1
+    },
+    "fold": 2,
+    "subcluster": "G04_c00"
+  },
+  "train_0187": {
+    "group": "G07",
+    "eo_count": 3,
+    "ir_count": 3,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G07_c16"
+  },
+  "train_0188": {
+    "group": "G01",
+    "eo_count": 9,
+    "ir_count": 4,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G01_c02"
+  },
+  "train_0189": {
+    "group": "G01",
+    "eo_count": 11,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G01_c23"
+  },
+  "train_0190": {
+    "group": "G04",
+    "eo_count": 8,
+    "ir_count": 10,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_cell_crack": 1
+    },
+    "fold": 3,
+    "subcluster": "G04_c10"
+  },
+  "train_0191": {
+    "group": "G10",
+    "eo_count": 2,
+    "ir_count": 2,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G10_all"
+  },
+  "train_0192": {
+    "group": "G04",
+    "eo_count": 18,
+    "ir_count": 13,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G04_c06"
+  },
+  "train_0193": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 72,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 1,
+    "subcluster": "G02_c08"
+  },
+  "train_0194": {
+    "group": "G04",
+    "eo_count": 5,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G04_c13"
+  },
+  "train_0195": {
+    "group": "G03",
+    "eo_count": 40,
+    "ir_count": 35,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G03_c00"
+  },
+  "train_0196": {
+    "group": "G04",
+    "eo_count": 6,
+    "ir_count": 9,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 1
+    },
+    "fold": 3,
+    "subcluster": "G04_c10"
+  },
+  "train_0197": {
+    "group": "G04",
+    "eo_count": 5,
+    "ir_count": 5,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G04_c13"
+  },
+  "train_0198": {
+    "group": "G04",
+    "eo_count": 10,
+    "ir_count": 10,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_cell_crack": 1
+    },
+    "fold": 0,
+    "subcluster": "G04_c05"
+  },
+  "train_0199": {
+    "group": "G01",
+    "eo_count": 11,
+    "ir_count": 9,
+    "cats": {
+      "crack_surface": 1
+    },
+    "fold": 3,
+    "subcluster": "G01_c10"
+  },
+  "train_0200": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 72,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 1,
+    "subcluster": "G02_c08"
+  },
+  "train_0201": {
+    "group": "G04",
+    "eo_count": 5,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G04_c01"
+  },
+  "train_0202": {
+    "group": "G01",
+    "eo_count": 5,
+    "ir_count": 5,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G01_c15"
+  },
+  "train_0203": {
+    "group": "G01",
+    "eo_count": 9,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G01_c08"
+  },
+  "train_0204": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 96,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 3,
+    "subcluster": "G02_c01"
+  },
+  "train_0205": {
+    "group": "G01",
+    "eo_count": 10,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G01_c05"
+  },
+  "train_0206": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 96,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 2,
+    "subcluster": "G02_c00"
+  },
+  "train_0207": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 72,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 1,
+    "subcluster": "G02_c08"
+  },
+  "train_0208": {
+    "group": "G04",
+    "eo_count": 8,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 1
+    },
+    "fold": 2,
+    "subcluster": "G04_c00"
+  },
+  "train_0209": {
+    "group": "G03",
+    "eo_count": 12,
+    "ir_count": 9,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G03_c05"
+  },
+  "train_0210": {
+    "group": "G01",
+    "eo_count": 10,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G01_c04"
+  },
+  "train_0211": {
+    "group": "G01",
+    "eo_count": 9,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G01_c11"
+  },
+  "train_0212": {
+    "group": "G11",
+    "eo_count": 24,
+    "ir_count": 18,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G11_all"
+  },
+  "train_0213": {
+    "group": "G04",
+    "eo_count": 10,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 2,
+      "hs_module_crack": 1
+    },
+    "fold": 1,
+    "subcluster": "G04_c02"
+  },
+  "train_0214": {
+    "group": "G06",
+    "eo_count": 128,
+    "ir_count": 85,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G06_all"
+  },
+  "train_0215": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 96,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 3,
+    "subcluster": "G02_c11"
+  },
+  "train_0216": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 96,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 2,
+    "subcluster": "G02_c00"
+  },
+  "train_0217": {
+    "group": "G02",
+    "eo_count": 48,
+    "ir_count": 33,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G02_c14"
+  },
+  "train_0218": {
+    "group": "G01",
+    "eo_count": 11,
+    "ir_count": 10,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G01_c09"
+  },
+  "train_0219": {
+    "group": "G04",
+    "eo_count": 8,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 1
+    },
+    "fold": 2,
+    "subcluster": "G04_c00"
+  },
+  "train_0220": {
+    "group": "G07",
+    "eo_count": 6,
+    "ir_count": 6,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G07_c00"
+  },
+  "train_0221": {
+    "group": "G01",
+    "eo_count": 5,
+    "ir_count": 4,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G01_c01"
+  },
+  "train_0222": {
+    "group": "G07",
+    "eo_count": 6,
+    "ir_count": 6,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G07_c13"
+  },
+  "train_0223": {
+    "group": "G10",
+    "eo_count": 12,
+    "ir_count": 10,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G10_all"
+  },
+  "train_0224": {
+    "group": "G02",
+    "eo_count": 48,
+    "ir_count": 32,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G02_c19"
+  },
+  "train_0225": {
+    "group": "G12",
+    "eo_count": 66,
+    "ir_count": 66,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G12_all"
+  },
+  "train_0226": {
+    "group": "G01",
+    "eo_count": 8,
+    "ir_count": 4,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G01_c00"
+  },
+  "train_0227": {
+    "group": "G10",
+    "eo_count": 9,
+    "ir_count": 9,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G10_all"
+  },
+  "train_0228": {
+    "group": "G07",
+    "eo_count": 3,
+    "ir_count": 3,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G07_c05"
+  },
+  "train_0229": {
+    "group": "G04",
+    "eo_count": 9,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 2,
+      "hs_module_crack": 1
+    },
+    "fold": 0,
+    "subcluster": "G04_c14"
+  },
+  "train_0230": {
+    "group": "G10",
+    "eo_count": 6,
+    "ir_count": 6,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G10_all"
+  },
+  "train_0231": {
+    "group": "G01",
+    "eo_count": 10,
+    "ir_count": 9,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G01_c22"
+  },
+  "train_0232": {
+    "group": "G04",
+    "eo_count": 10,
+    "ir_count": 10,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_cell_crack": 1
+    },
+    "fold": 0,
+    "subcluster": "G04_c05"
+  },
+  "train_0233": {
+    "group": "G04",
+    "eo_count": 6,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G04_c21"
+  },
+  "train_0234": {
+    "group": "G01",
+    "eo_count": 11,
+    "ir_count": 10,
+    "cats": {
+      "crack_surface": 1
+    },
+    "fold": 2,
+    "subcluster": "G01_c16"
+  },
+  "train_0235": {
+    "group": "G04",
+    "eo_count": 10,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 2,
+      "hs_module_crack": 1
+    },
+    "fold": 1,
+    "subcluster": "G04_c02"
+  },
+  "train_0236": {
+    "group": "G01",
+    "eo_count": 10,
+    "ir_count": 10,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G01_c22"
+  },
+  "train_0237": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 73,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 0,
+    "subcluster": "G02_c13"
+  },
+  "train_0238": {
+    "group": "G04",
+    "eo_count": 10,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 2,
+      "hs_module_crack": 1
+    },
+    "fold": 1,
+    "subcluster": "G04_c02"
+  },
+  "train_0239": {
+    "group": "G01",
+    "eo_count": 12,
+    "ir_count": 9,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G01_c09"
+  },
+  "train_0240": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 96,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 0,
+    "subcluster": "G02_c09"
+  },
+  "train_0241": {
+    "group": "G04",
+    "eo_count": 5,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G04_c18"
+  },
+  "train_0242": {
+    "group": "G04",
+    "eo_count": 10,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 2,
+      "hs_module_crack": 1
+    },
+    "fold": 1,
+    "subcluster": "G04_c02"
+  },
+  "train_0243": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 96,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 3,
+    "subcluster": "G02_c11"
+  },
+  "train_0244": {
+    "group": "G04",
+    "eo_count": 10,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 2,
+      "hs_module_crack": 1
+    },
+    "fold": 1,
+    "subcluster": "G04_c02"
+  },
+  "train_0245": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 64,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 2,
+    "subcluster": "G02_c07"
+  },
+  "train_0246": {
+    "group": "G01",
+    "eo_count": 11,
+    "ir_count": 10,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G01_c10"
+  },
+  "train_0247": {
+    "group": "G04",
+    "eo_count": 8,
+    "ir_count": 8,
+    "cats": {
+      "hs_module_crack": 1
+    },
+    "fold": 2,
+    "subcluster": "G04_c00"
+  },
+  "train_0248": {
+    "group": "G10",
+    "eo_count": 9,
+    "ir_count": 6,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G10_all"
+  },
+  "train_0249": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 96,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 2,
+    "subcluster": "G02_c00"
+  },
+  "train_0250": {
+    "group": "G04",
+    "eo_count": 8,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 2,
+      "hs_module_crack": 1
+    },
+    "fold": 0,
+    "subcluster": "G04_c23"
+  },
+  "train_0251": {
+    "group": "G02",
+    "eo_count": 88,
+    "ir_count": 65,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 1,
+    "subcluster": "G02_c22"
+  },
+  "train_0252": {
+    "group": "G04",
+    "eo_count": 12,
+    "ir_count": 10,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G04_c07"
+  },
+  "train_0253": {
+    "group": "G11",
+    "eo_count": 20,
+    "ir_count": 15,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G11_all"
+  },
+  "train_0254": {
+    "group": "G04",
+    "eo_count": 4,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G04_c08"
+  },
+  "train_0255": {
+    "group": "G01",
+    "eo_count": 8,
+    "ir_count": 4,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G01_c03"
+  },
+  "train_0256": {
+    "group": "G10",
+    "eo_count": 6,
+    "ir_count": 6,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G10_all"
+  },
+  "train_0257": {
+    "group": "G04",
+    "eo_count": 10,
+    "ir_count": 10,
+    "cats": {
+      "crack_conductive": 2,
+      "hs_module_crack": 1
+    },
+    "fold": 3,
+    "subcluster": "G04_c17"
+  },
+  "train_0258": {
+    "group": "G01",
+    "eo_count": 5,
+    "ir_count": 4,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G01_c08"
+  },
+  "train_0259": {
+    "group": "G04",
+    "eo_count": 8,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 2,
+      "hs_module_crack": 1
+    },
+    "fold": 0,
+    "subcluster": "G04_c23"
+  },
+  "train_0260": {
+    "group": "G04",
+    "eo_count": 7,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 2,
+      "hs_module_crack": 1
+    },
+    "fold": 0,
+    "subcluster": "G04_c16"
+  },
+  "train_0261": {
+    "group": "G01",
+    "eo_count": 8,
+    "ir_count": 3,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G01_c02"
+  },
+  "train_0262": {
+    "group": "G01",
+    "eo_count": 10,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G01_c11"
+  },
+  "train_0263": {
+    "group": "G03",
+    "eo_count": 36,
+    "ir_count": 31,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G03_c01"
+  },
+  "train_0264": {
+    "group": "G04",
+    "eo_count": 4,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 1
+    },
+    "fold": 2,
+    "subcluster": "G04_c15"
+  },
+  "train_0265": {
+    "group": "G10",
+    "eo_count": 11,
+    "ir_count": 11,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G10_all"
+  },
+  "train_0266": {
+    "group": "G04",
+    "eo_count": 10,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G04_c01"
+  },
+  "train_0267": {
+    "group": "G01",
+    "eo_count": 11,
+    "ir_count": 9,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G01_c10"
+  },
+  "train_0268": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 72,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 1,
+    "subcluster": "G02_c08"
+  },
+  "train_0269": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 72,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 1,
+    "subcluster": "G02_c08"
+  },
+  "train_0270": {
+    "group": "G04",
+    "eo_count": 10,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 2,
+      "hs_module_crack": 1
+    },
+    "fold": 1,
+    "subcluster": "G04_c02"
+  },
+  "train_0271": {
+    "group": "G07",
+    "eo_count": 8,
+    "ir_count": 4,
+    "cats": {
+      "crack_impact": 1
+    },
+    "fold": 1,
+    "subcluster": "G07_c08"
+  },
+  "train_0272": {
+    "group": "G01",
+    "eo_count": 10,
+    "ir_count": 10,
+    "cats": {
+      "crack_surface": 1
+    },
+    "fold": 1,
+    "subcluster": "G01_c11"
+  },
+  "train_0273": {
+    "group": "G01",
+    "eo_count": 9,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G01_c05"
+  },
+  "train_0274": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 96,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 0,
+    "subcluster": "G02_c09"
+  },
+  "train_0275": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 74,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 3,
+    "subcluster": "G02_c02"
+  },
+  "train_0276": {
+    "group": "G01",
+    "eo_count": 8,
+    "ir_count": 6,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G01_c07"
+  },
+  "train_0277": {
+    "group": "G01",
+    "eo_count": 5,
+    "ir_count": 7,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G01_c08"
+  },
+  "train_0278": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 72,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 0,
+    "subcluster": "G02_c13"
+  },
+  "train_0279": {
+    "group": "G01",
+    "eo_count": 11,
+    "ir_count": 10,
+    "cats": {
+      "crack_surface": 1
+    },
+    "fold": 2,
+    "subcluster": "G01_c16"
+  },
+  "train_0280": {
+    "group": "G01",
+    "eo_count": 11,
+    "ir_count": 10,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G01_c10"
+  },
+  "train_0281": {
+    "group": "G07",
+    "eo_count": 6,
+    "ir_count": 6,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G07_c14"
+  },
+  "train_0282": {
+    "group": "G07",
+    "eo_count": 6,
+    "ir_count": 6,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G07_c14"
+  },
+  "train_0283": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 96,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 3,
+    "subcluster": "G02_c01"
+  },
+  "train_0284": {
+    "group": "G01",
+    "eo_count": 9,
+    "ir_count": 8,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 2,
+    "subcluster": "G01_c18"
+  },
+  "train_0285": {
+    "group": "G04",
+    "eo_count": 10,
+    "ir_count": 10,
+    "cats": {
+      "crack_conductive": 2,
+      "hs_module_crack": 1
+    },
+    "fold": 3,
+    "subcluster": "G04_c17"
+  },
+  "train_0286": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 88,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 2,
+    "subcluster": "G02_c03"
+  },
+  "train_0287": {
+    "group": "G11",
+    "eo_count": 27,
+    "ir_count": 18,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G11_all"
+  },
+  "train_0288": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 96,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 2,
+    "subcluster": "G02_c00"
+  },
+  "train_0289": {
+    "group": "G01",
+    "eo_count": 6,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G01_c01"
+  },
+  "train_0290": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 97,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 0,
+    "subcluster": "G02_c09"
+  },
+  "train_0291": {
+    "group": "G05",
+    "eo_count": 32,
+    "ir_count": 32,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G05_all"
+  },
+  "train_0292": {
+    "group": "G10",
+    "eo_count": 10,
+    "ir_count": 9,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G10_all"
+  },
+  "train_0293": {
+    "group": "G04",
+    "eo_count": 10,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 2,
+      "hs_module_crack": 1
+    },
+    "fold": 1,
+    "subcluster": "G04_c02"
+  },
+  "train_0294": {
+    "group": "G07",
+    "eo_count": 7,
+    "ir_count": 6,
+    "cats": {
+      "crack_impact": 1
+    },
+    "fold": 3,
+    "subcluster": "G07_c06"
+  },
+  "train_0295": {
+    "group": "G03",
+    "eo_count": 24,
+    "ir_count": 20,
+    "cats": {
+      "hs_diode_string": 2
+    },
+    "fold": 0,
+    "subcluster": "G03_c00"
+  },
+  "train_0296": {
+    "group": "G05",
+    "eo_count": 40,
+    "ir_count": 40,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G05_all"
+  },
+  "train_0297": {
+    "group": "G04",
+    "eo_count": 9,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 2,
+      "hs_module_crack": 1
+    },
+    "fold": 0,
+    "subcluster": "G04_c14"
+  },
+  "train_0298": {
+    "group": "G01",
+    "eo_count": 8,
+    "ir_count": 4,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G01_c19"
+  },
+  "train_0299": {
+    "group": "G04",
+    "eo_count": 6,
+    "ir_count": 6,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G04_c19"
+  },
+  "train_0300": {
+    "group": "G10",
+    "eo_count": 3,
+    "ir_count": 4,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G10_all"
+  },
+  "train_0301": {
+    "group": "G10",
+    "eo_count": 12,
+    "ir_count": 12,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G10_all"
+  },
+  "train_0302": {
+    "group": "G01",
+    "eo_count": 5,
+    "ir_count": 4,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G01_c04"
+  },
+  "train_0303": {
+    "group": "G04",
+    "eo_count": 7,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 2,
+      "hs_module_crack": 1
+    },
+    "fold": 0,
+    "subcluster": "G04_c16"
+  },
+  "train_0304": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 96,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 2,
+    "subcluster": "G02_c00"
+  },
+  "train_0305": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 97,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 3,
+    "subcluster": "G02_c01"
+  },
+  "train_0306": {
+    "group": "G11",
+    "eo_count": 22,
+    "ir_count": 17,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G11_all"
+  },
+  "train_0307": {
+    "group": "G01",
+    "eo_count": 11,
+    "ir_count": 10,
+    "cats": {
+      "crack_surface": 1
+    },
+    "fold": 2,
+    "subcluster": "G01_c16"
+  },
+  "train_0308": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 72,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 0,
+    "subcluster": "G02_c17"
+  },
+  "train_0309": {
+    "group": "G01",
+    "eo_count": 5,
+    "ir_count": 4,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G01_c13"
+  },
+  "train_0310": {
+    "group": "G10",
+    "eo_count": 7,
+    "ir_count": 6,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G10_all"
+  },
+  "train_0311": {
+    "group": "G05",
+    "eo_count": 24,
+    "ir_count": 32,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G05_all"
+  },
+  "train_0312": {
+    "group": "G01",
+    "eo_count": 11,
+    "ir_count": 9,
+    "cats": {
+      "crack_surface": 1
+    },
+    "fold": 3,
+    "subcluster": "G01_c10"
+  },
+  "train_0313": {
+    "group": "G04",
+    "eo_count": 8,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 1
+    },
+    "fold": 2,
+    "subcluster": "G04_c00"
+  },
+  "train_0314": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 72,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 1,
+    "subcluster": "G02_c08"
+  },
+  "train_0315": {
+    "group": "G12",
+    "eo_count": 66,
+    "ir_count": 66,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G12_all"
+  },
+  "train_0316": {
+    "group": "G04",
+    "eo_count": 7,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 2,
+      "hs_module_crack": 1
+    },
+    "fold": 0,
+    "subcluster": "G04_c16"
+  },
+  "train_0317": {
+    "group": "G04",
+    "eo_count": 5,
+    "ir_count": 5,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G04_c13"
+  },
+  "train_0318": {
+    "group": "G04",
+    "eo_count": 10,
+    "ir_count": 10,
+    "cats": {
+      "crack_conductive": 2,
+      "hs_module_crack": 1
+    },
+    "fold": 3,
+    "subcluster": "G04_c17"
+  },
+  "train_0319": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 96,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 0,
+    "subcluster": "G02_c09"
+  },
+  "train_0320": {
+    "group": "G04",
+    "eo_count": 6,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G04_c21"
+  },
+  "train_0321": {
+    "group": "G04",
+    "eo_count": 12,
+    "ir_count": 10,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G04_c07"
+  },
+  "train_0322": {
+    "group": "G01",
+    "eo_count": 5,
+    "ir_count": 5,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G01_c15"
+  },
+  "train_0323": {
+    "group": "G04",
+    "eo_count": 6,
+    "ir_count": 9,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G04_c18"
+  },
+  "train_0324": {
+    "group": "G04",
+    "eo_count": 5,
+    "ir_count": 10,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G04_c03"
+  },
+  "train_0325": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 72,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 1,
+    "subcluster": "G02_c08"
+  },
+  "train_0326": {
+    "group": "G01",
+    "eo_count": 8,
+    "ir_count": 4,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G01_c17"
+  },
+  "train_0327": {
+    "group": "G04",
+    "eo_count": 10,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 2,
+      "hs_module_crack": 1
+    },
+    "fold": 1,
+    "subcluster": "G04_c02"
+  },
+  "train_0328": {
+    "group": "G01",
+    "eo_count": 5,
+    "ir_count": 9,
+    "cats": {
+      "crack_surface": 1
+    },
+    "fold": 1,
+    "subcluster": "G01_c06"
+  },
+  "train_0329": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 96,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 3,
+    "subcluster": "G02_c11"
+  },
+  "train_0330": {
+    "group": "G01",
+    "eo_count": 10,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G01_c18"
+  },
+  "train_0331": {
+    "group": "G03",
+    "eo_count": 29,
+    "ir_count": 19,
+    "cats": {
+      "hs_diode_string": 2
+    },
+    "fold": 2,
+    "subcluster": "G03_c07"
+  },
+  "train_0332": {
+    "group": "G11",
+    "eo_count": 21,
+    "ir_count": 15,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G11_all"
+  },
+  "train_0333": {
+    "group": "G04",
+    "eo_count": 4,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 1
+    },
+    "fold": 2,
+    "subcluster": "G04_c15"
+  },
+  "train_0334": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 96,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 3,
+    "subcluster": "G02_c11"
+  },
+  "train_0335": {
+    "group": "G04",
+    "eo_count": 6,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 2,
+      "hs_module_crack": 1
+    },
+    "fold": 0,
+    "subcluster": "G04_c16"
+  },
+  "train_0336": {
+    "group": "G04",
+    "eo_count": 8,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 1
+    },
+    "fold": 2,
+    "subcluster": "G04_c00"
+  },
+  "train_0337": {
+    "group": "G07",
+    "eo_count": 3,
+    "ir_count": 3,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G07_c16"
+  },
+  "train_0338": {
+    "group": "G04",
+    "eo_count": 5,
+    "ir_count": 10,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G04_c20"
+  },
+  "train_0339": {
+    "group": "G04",
+    "eo_count": 9,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 2,
+      "hs_module_crack": 1
+    },
+    "fold": 0,
+    "subcluster": "G04_c14"
+  },
+  "train_0340": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 96,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 3,
+    "subcluster": "G02_c01"
+  },
+  "train_0341": {
+    "group": "G01",
+    "eo_count": 5,
+    "ir_count": 5,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G01_c15"
+  },
+  "train_0342": {
+    "group": "G07",
+    "eo_count": 3,
+    "ir_count": 3,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G07_c05"
+  },
+  "train_0343": {
+    "group": "G03",
+    "eo_count": 24,
+    "ir_count": 21,
+    "cats": {
+      "hs_diode_string": 2
+    },
+    "fold": 1,
+    "subcluster": "G03_c04"
+  },
+  "train_0344": {
+    "group": "G04",
+    "eo_count": 6,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 2,
+      "hs_module_crack": 1
+    },
+    "fold": 0,
+    "subcluster": "G04_c16"
+  },
+  "train_0345": {
+    "group": "G10",
+    "eo_count": 4,
+    "ir_count": 3,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G10_all"
+  },
+  "train_0346": {
+    "group": "G01",
+    "eo_count": 11,
+    "ir_count": 9,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G01_c10"
+  },
+  "train_0347": {
+    "group": "G04",
+    "eo_count": 8,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 1
+    },
+    "fold": 2,
+    "subcluster": "G04_c00"
+  },
+  "train_0348": {
+    "group": "G01",
+    "eo_count": 10,
+    "ir_count": 8,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 2,
+    "subcluster": "G01_c18"
+  },
+  "train_0349": {
+    "group": "G04",
+    "eo_count": 10,
+    "ir_count": 10,
+    "cats": {
+      "crack_conductive": 2,
+      "hs_module_crack": 1
+    },
+    "fold": 3,
+    "subcluster": "G04_c17"
+  },
+  "train_0350": {
+    "group": "G01",
+    "eo_count": 8,
+    "ir_count": 3,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G01_c02"
+  },
+  "train_0351": {
+    "group": "G04",
+    "eo_count": 10,
+    "ir_count": 10,
+    "cats": {
+      "crack_conductive": 2,
+      "hs_module_crack": 1
+    },
+    "fold": 3,
+    "subcluster": "G04_c17"
+  },
+  "train_0352": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 72,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 0,
+    "subcluster": "G02_c13"
+  },
+  "train_0353": {
+    "group": "G04",
+    "eo_count": 5,
+    "ir_count": 10,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G04_c20"
+  },
+  "train_0354": {
+    "group": "G02",
+    "eo_count": 48,
+    "ir_count": 32,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G02_c19"
+  },
+  "train_0355": {
+    "group": "G04",
+    "eo_count": 5,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 1
+    },
+    "fold": 3,
+    "subcluster": "G04_c12"
+  },
+  "train_0356": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 96,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 2,
+    "subcluster": "G02_c00"
+  },
+  "train_0357": {
+    "group": "G01",
+    "eo_count": 5,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G01_c01"
+  },
+  "train_0358": {
+    "group": "G04",
+    "eo_count": 10,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 2,
+      "hs_module_crack": 1
+    },
+    "fold": 1,
+    "subcluster": "G04_c02"
+  },
+  "train_0359": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 64,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 2,
+    "subcluster": "G02_c07"
+  },
+  "train_0360": {
+    "group": "G11",
+    "eo_count": 24,
+    "ir_count": 20,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G11_all"
+  },
+  "train_0361": {
+    "group": "G07",
+    "eo_count": 6,
+    "ir_count": 6,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G07_c10"
+  },
+  "train_0362": {
+    "group": "G04",
+    "eo_count": 5,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 1
+    },
+    "fold": 3,
+    "subcluster": "G04_c12"
+  },
+  "train_0363": {
+    "group": "G10",
+    "eo_count": 4,
+    "ir_count": 6,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G10_all"
+  },
+  "train_0364": {
+    "group": "G12",
+    "eo_count": 66,
+    "ir_count": 66,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G12_all"
+  },
+  "train_0365": {
+    "group": "G04",
+    "eo_count": 5,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 1
+    },
+    "fold": 1,
+    "subcluster": "G04_c02"
+  },
+  "train_0366": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 96,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 3,
+    "subcluster": "G02_c01"
+  },
+  "train_0367": {
+    "group": "G01",
+    "eo_count": 8,
+    "ir_count": 4,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G01_c03"
+  },
+  "train_0368": {
+    "group": "G09",
+    "eo_count": 90,
+    "ir_count": 90,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G09_all"
+  },
+  "train_0369": {
+    "group": "G02",
+    "eo_count": 80,
+    "ir_count": 64,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 1,
+    "subcluster": "G02_c06"
+  },
+  "train_0370": {
+    "group": "G01",
+    "eo_count": 8,
+    "ir_count": 4,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G01_c00"
+  },
+  "train_0371": {
+    "group": "G11",
+    "eo_count": 23,
+    "ir_count": 17,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G11_all"
+  },
+  "train_0372": {
+    "group": "G05",
+    "eo_count": 24,
+    "ir_count": 24,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G05_all"
+  },
+  "train_0373": {
+    "group": "G01",
+    "eo_count": 8,
+    "ir_count": 4,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G01_c00"
+  },
+  "train_0374": {
+    "group": "G01",
+    "eo_count": 5,
+    "ir_count": 4,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G01_c04"
+  },
+  "train_0375": {
+    "group": "G04",
+    "eo_count": 18,
+    "ir_count": 14,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G04_c07"
+  },
+  "train_0376": {
+    "group": "G01",
+    "eo_count": 8,
+    "ir_count": 4,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G01_c05"
+  },
+  "train_0377": {
+    "group": "G01",
+    "eo_count": 5,
+    "ir_count": 9,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G01_c15"
+  },
+  "train_0378": {
+    "group": "G04",
+    "eo_count": 6,
+    "ir_count": 10,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 1
+    },
+    "fold": 3,
+    "subcluster": "G04_c10"
+  },
+  "train_0379": {
+    "group": "G04",
+    "eo_count": 5,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G04_c13"
+  },
+  "train_0380": {
+    "group": "G04",
+    "eo_count": 18,
+    "ir_count": 13,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G04_c06"
+  },
+  "train_0381": {
+    "group": "G01",
+    "eo_count": 10,
+    "ir_count": 9,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G01_c11"
+  },
+  "train_0382": {
+    "group": "G01",
+    "eo_count": 5,
+    "ir_count": 4,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G01_c01"
+  },
+  "train_0383": {
+    "group": "G01",
+    "eo_count": 8,
+    "ir_count": 3,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G01_c00"
+  },
+  "train_0384": {
+    "group": "G04",
+    "eo_count": 8,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 1
+    },
+    "fold": 2,
+    "subcluster": "G04_c00"
+  },
+  "train_0385": {
+    "group": "G04",
+    "eo_count": 8,
+    "ir_count": 10,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_cell_crack": 1
+    },
+    "fold": 3,
+    "subcluster": "G04_c10"
+  },
+  "train_0386": {
+    "group": "G07",
+    "eo_count": 3,
+    "ir_count": 6,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G07_c07"
+  },
+  "train_0387": {
+    "group": "G11",
+    "eo_count": 16,
+    "ir_count": 12,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G11_all"
+  },
+  "train_0388": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 72,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 1,
+    "subcluster": "G02_c08"
+  },
+  "train_0389": {
+    "group": "G04",
+    "eo_count": 8,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 1
+    },
+    "fold": 2,
+    "subcluster": "G04_c00"
+  },
+  "train_0390": {
+    "group": "G01",
+    "eo_count": 11,
+    "ir_count": 10,
+    "cats": {
+      "crack_surface": 1
+    },
+    "fold": 0,
+    "subcluster": "G01_c17"
+  },
+  "train_0391": {
+    "group": "G04",
+    "eo_count": 10,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 2,
+      "hs_module_crack": 1
+    },
+    "fold": 1,
+    "subcluster": "G04_c02"
+  },
+  "train_0392": {
+    "group": "G01",
+    "eo_count": 8,
+    "ir_count": 5,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G01_c03"
+  },
+  "train_0393": {
+    "group": "G01",
+    "eo_count": 5,
+    "ir_count": 5,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G01_c15"
+  },
+  "train_0394": {
+    "group": "G04",
+    "eo_count": 6,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G04_c21"
+  },
+  "train_0395": {
+    "group": "G01",
+    "eo_count": 5,
+    "ir_count": 9,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G01_c12"
+  },
+  "train_0396": {
+    "group": "G10",
+    "eo_count": 5,
+    "ir_count": 6,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G10_all"
+  },
+  "train_0397": {
+    "group": "G04",
+    "eo_count": 8,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 1
+    },
+    "fold": 2,
+    "subcluster": "G04_c00"
+  },
+  "train_0398": {
+    "group": "G04",
+    "eo_count": 9,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 2,
+      "hs_module_crack": 1
+    },
+    "fold": 0,
+    "subcluster": "G04_c14"
+  },
+  "train_0399": {
+    "group": "G04",
+    "eo_count": 8,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 1
+    },
+    "fold": 3,
+    "subcluster": "G04_c11"
+  },
+  "train_0400": {
+    "group": "G10",
+    "eo_count": 6,
+    "ir_count": 6,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G10_all"
+  },
+  "train_0401": {
+    "group": "G01",
+    "eo_count": 5,
+    "ir_count": 13,
+    "cats": {
+      "crack_surface": 1
+    },
+    "fold": 1,
+    "subcluster": "G01_c06"
+  },
+  "train_0402": {
+    "group": "G04",
+    "eo_count": 6,
+    "ir_count": 13,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G04_c20"
+  },
+  "train_0403": {
+    "group": "G01",
+    "eo_count": 5,
+    "ir_count": 4,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G01_c14"
+  },
+  "train_0404": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 72,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 0,
+    "subcluster": "G02_c17"
+  },
+  "train_0405": {
+    "group": "G01",
+    "eo_count": 11,
+    "ir_count": 9,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G01_c10"
+  },
+  "train_0406": {
+    "group": "G04",
+    "eo_count": 18,
+    "ir_count": 10,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G04_c03"
+  },
+  "train_0407": {
+    "group": "G04",
+    "eo_count": 8,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 1
+    },
+    "fold": 2,
+    "subcluster": "G04_c00"
+  },
+  "train_0408": {
+    "group": "G04",
+    "eo_count": 5,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 1
+    },
+    "fold": 2,
+    "subcluster": "G04_c04"
+  },
+  "train_0409": {
+    "group": "G04",
+    "eo_count": 8,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 2,
+      "hs_module_crack": 1
+    },
+    "fold": 0,
+    "subcluster": "G04_c23"
+  },
+  "train_0410": {
+    "group": "G01",
+    "eo_count": 12,
+    "ir_count": 10,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G01_c20"
+  },
+  "train_0411": {
+    "group": "G04",
+    "eo_count": 5,
+    "ir_count": 10,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G04_c20"
+  },
+  "train_0412": {
+    "group": "G12",
+    "eo_count": 66,
+    "ir_count": 66,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G12_all"
+  },
+  "train_0413": {
+    "group": "G04",
+    "eo_count": 4,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G04_c08"
+  },
+  "train_0414": {
+    "group": "G01",
+    "eo_count": 11,
+    "ir_count": 9,
+    "cats": {
+      "crack_surface": 1
+    },
+    "fold": 3,
+    "subcluster": "G01_c10"
+  },
+  "train_0415": {
+    "group": "G04",
+    "eo_count": 8,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 1
+    },
+    "fold": 3,
+    "subcluster": "G04_c11"
+  },
+  "train_0416": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 72,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 0,
+    "subcluster": "G02_c17"
+  },
+  "train_0417": {
+    "group": "G04",
+    "eo_count": 5,
+    "ir_count": 4,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G04_c01"
+  },
+  "train_0418": {
+    "group": "G01",
+    "eo_count": 10,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G01_c08"
+  },
+  "train_0419": {
+    "group": "G04",
+    "eo_count": 10,
+    "ir_count": 10,
+    "cats": {
+      "crack_conductive": 2,
+      "hs_module_crack": 1
+    },
+    "fold": 3,
+    "subcluster": "G04_c17"
+  },
+  "train_0420": {
+    "group": "G04",
+    "eo_count": 10,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 2,
+      "hs_module_crack": 1
+    },
+    "fold": 1,
+    "subcluster": "G04_c02"
+  },
+  "train_0421": {
+    "group": "G04",
+    "eo_count": 8,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 1
+    },
+    "fold": 2,
+    "subcluster": "G04_c00"
+  },
+  "train_0422": {
+    "group": "G01",
+    "eo_count": 5,
+    "ir_count": 9,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G01_c12"
+  },
+  "train_0423": {
+    "group": "G10",
+    "eo_count": 11,
+    "ir_count": 12,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G10_all"
+  },
+  "train_0424": {
+    "group": "G04",
+    "eo_count": 12,
+    "ir_count": 10,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G04_c07"
+  },
+  "train_0425": {
+    "group": "G11",
+    "eo_count": 20,
+    "ir_count": 15,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G11_all"
+  },
+  "train_0426": {
+    "group": "G01",
+    "eo_count": 11,
+    "ir_count": 9,
+    "cats": {
+      "crack_surface": 1
+    },
+    "fold": 3,
+    "subcluster": "G01_c10"
+  },
+  "train_0427": {
+    "group": "G01",
+    "eo_count": 10,
+    "ir_count": 9,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G01_c11"
+  },
+  "train_0428": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 80,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 3,
+    "subcluster": "G02_c02"
+  },
+  "train_0429": {
+    "group": "G01",
+    "eo_count": 5,
+    "ir_count": 4,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G01_c04"
+  },
+  "train_0430": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 64,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 2,
+    "subcluster": "G02_c07"
+  },
+  "train_0431": {
+    "group": "G01",
+    "eo_count": 6,
+    "ir_count": 9,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G01_c21"
+  },
+  "train_0432": {
+    "group": "G10",
+    "eo_count": 7,
+    "ir_count": 6,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G10_all"
+  },
+  "train_0433": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 65,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 2,
+    "subcluster": "G02_c07"
+  },
+  "train_0434": {
+    "group": "G01",
+    "eo_count": 5,
+    "ir_count": 4,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G01_c04"
+  },
+  "train_0435": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 72,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 1,
+    "subcluster": "G02_c08"
+  },
+  "train_0436": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 90,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 2,
+    "subcluster": "G02_c03"
+  },
+  "train_0437": {
+    "group": "G01",
+    "eo_count": 6,
+    "ir_count": 5,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G01_c07"
+  },
+  "train_0438": {
+    "group": "G04",
+    "eo_count": 5,
+    "ir_count": 10,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G04_c13"
+  },
+  "train_0439": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 72,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 1,
+    "subcluster": "G02_c08"
+  },
+  "train_0440": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 72,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 1,
+    "subcluster": "G02_c08"
+  },
+  "train_0441": {
+    "group": "G04",
+    "eo_count": 5,
+    "ir_count": 4,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 1
+    },
+    "fold": 1,
+    "subcluster": "G04_c02"
+  },
+  "train_0442": {
+    "group": "G01",
+    "eo_count": 12,
+    "ir_count": 10,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G01_c09"
+  },
+  "train_0443": {
+    "group": "G10",
+    "eo_count": 9,
+    "ir_count": 9,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G10_all"
+  },
+  "train_0444": {
+    "group": "G04",
+    "eo_count": 7,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 2,
+      "hs_module_crack": 1
+    },
+    "fold": 0,
+    "subcluster": "G04_c16"
+  },
+  "train_0445": {
+    "group": "G04",
+    "eo_count": 9,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 2,
+      "hs_module_crack": 1
+    },
+    "fold": 0,
+    "subcluster": "G04_c14"
+  },
+  "train_0446": {
+    "group": "G04",
+    "eo_count": 10,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 1
+    },
+    "fold": 2,
+    "subcluster": "G04_c15"
+  },
+  "train_0447": {
+    "group": "G01",
+    "eo_count": 7,
+    "ir_count": 3,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G01_c03"
+  },
+  "train_0448": {
+    "group": "G01",
+    "eo_count": 5,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G01_c01"
+  },
+  "train_0449": {
+    "group": "G04",
+    "eo_count": 10,
+    "ir_count": 10,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 1
+    },
+    "fold": 0,
+    "subcluster": "G04_c05"
+  },
+  "train_0450": {
+    "group": "G04",
+    "eo_count": 5,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G04_c01"
+  },
+  "train_0451": {
+    "group": "G05",
+    "eo_count": 24,
+    "ir_count": 40,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G05_all"
+  },
+  "train_0452": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 96,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 0,
+    "subcluster": "G02_c09"
+  },
+  "train_0453": {
+    "group": "G01",
+    "eo_count": 10,
+    "ir_count": 9,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G01_c15"
+  },
+  "train_0454": {
+    "group": "G04",
+    "eo_count": 10,
+    "ir_count": 10,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_cell_crack": 1
+    },
+    "fold": 0,
+    "subcluster": "G04_c05"
+  },
+  "train_0455": {
+    "group": "G04",
+    "eo_count": 5,
+    "ir_count": 11,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 1
+    },
+    "fold": 1,
+    "subcluster": "G04_c01"
+  },
+  "train_0456": {
+    "group": "G01",
+    "eo_count": 10,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G01_c23"
+  },
+  "train_0457": {
+    "group": "G07",
+    "eo_count": 6,
+    "ir_count": 4,
+    "cats": {
+      "crack_impact": 1
+    },
+    "fold": 2,
+    "subcluster": "G07_c03"
+  },
+  "train_0458": {
+    "group": "G01",
+    "eo_count": 11,
+    "ir_count": 9,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G01_c09"
+  },
+  "train_0459": {
+    "group": "G11",
+    "eo_count": 22,
+    "ir_count": 15,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G11_all"
+  },
+  "train_0460": {
+    "group": "G01",
+    "eo_count": 11,
+    "ir_count": 10,
+    "cats": {
+      "crack_surface": 1
+    },
+    "fold": 2,
+    "subcluster": "G01_c16"
+  },
+  "train_0461": {
+    "group": "G04",
+    "eo_count": 9,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 2,
+      "hs_module_crack": 1
+    },
+    "fold": 0,
+    "subcluster": "G04_c14"
+  },
+  "train_0462": {
+    "group": "G10",
+    "eo_count": 4,
+    "ir_count": 3,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G10_all"
+  },
+  "train_0463": {
+    "group": "G04",
+    "eo_count": 6,
+    "ir_count": 10,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 1
+    },
+    "fold": 3,
+    "subcluster": "G04_c10"
+  },
+  "train_0464": {
+    "group": "G01",
+    "eo_count": 7,
+    "ir_count": 3,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G01_c02"
+  },
+  "train_0465": {
+    "group": "G01",
+    "eo_count": 10,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G01_c04"
+  },
+  "train_0466": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 97,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 0,
+    "subcluster": "G02_c09"
+  },
+  "train_0467": {
+    "group": "G11",
+    "eo_count": 14,
+    "ir_count": 15,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G11_all"
+  },
+  "train_0468": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 96,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 3,
+    "subcluster": "G02_c01"
+  },
+  "train_0469": {
+    "group": "G04",
+    "eo_count": 5,
+    "ir_count": 10,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G04_c03"
+  },
+  "train_0470": {
+    "group": "G04",
+    "eo_count": 10,
+    "ir_count": 10,
+    "cats": {
+      "crack_conductive": 2,
+      "hs_module_crack": 1
+    },
+    "fold": 3,
+    "subcluster": "G04_c17"
+  },
+  "train_0471": {
+    "group": "G01",
+    "eo_count": 5,
+    "ir_count": 4,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G01_c01"
+  },
+  "train_0472": {
+    "group": "G07",
+    "eo_count": 6,
+    "ir_count": 6,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G07_c10"
+  },
+  "train_0473": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 96,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 3,
+    "subcluster": "G02_c11"
+  },
+  "train_0474": {
+    "group": "G01",
+    "eo_count": 5,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G01_c01"
+  },
+  "train_0475": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 73,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 1,
+    "subcluster": "G02_c08"
+  },
+  "train_0476": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 72,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 1,
+    "subcluster": "G02_c08"
+  },
+  "train_0477": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 72,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 0,
+    "subcluster": "G02_c17"
+  },
+  "train_0478": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 73,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 0,
+    "subcluster": "G02_c13"
+  },
+  "train_0479": {
+    "group": "G07",
+    "eo_count": 6,
+    "ir_count": 3,
+    "cats": {
+      "crack_impact": 1
+    },
+    "fold": 2,
+    "subcluster": "G07_c03"
+  },
+  "train_0480": {
+    "group": "G04",
+    "eo_count": 18,
+    "ir_count": 14,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G04_c07"
+  },
+  "train_0481": {
+    "group": "G12",
+    "eo_count": 66,
+    "ir_count": 66,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G12_all"
+  },
+  "train_0482": {
+    "group": "G04",
+    "eo_count": 6,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 1
+    },
+    "fold": 3,
+    "subcluster": "G04_c10"
+  },
+  "train_0483": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 72,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 1,
+    "subcluster": "G02_c08"
+  },
+  "train_0484": {
+    "group": "G01",
+    "eo_count": 5,
+    "ir_count": 4,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G01_c04"
+  },
+  "train_0485": {
+    "group": "G01",
+    "eo_count": 11,
+    "ir_count": 9,
+    "cats": {
+      "crack_surface": 1
+    },
+    "fold": 3,
+    "subcluster": "G01_c10"
+  },
+  "train_0486": {
+    "group": "G09",
+    "eo_count": 90,
+    "ir_count": 91,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G09_all"
+  },
+  "train_0487": {
+    "group": "G04",
+    "eo_count": 6,
+    "ir_count": 10,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G04_c18"
+  },
+  "train_0488": {
+    "group": "G01",
+    "eo_count": 10,
+    "ir_count": 9,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G01_c11"
+  },
+  "train_0489": {
+    "group": "G04",
+    "eo_count": 8,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 1
+    },
+    "fold": 2,
+    "subcluster": "G04_c00"
+  },
+  "train_0490": {
+    "group": "G04",
+    "eo_count": 4,
+    "ir_count": 4,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G04_c08"
+  },
+  "train_0491": {
+    "group": "G10",
+    "eo_count": 6,
+    "ir_count": 6,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G10_all"
+  },
+  "train_0492": {
+    "group": "G07",
+    "eo_count": 6,
+    "ir_count": 6,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G07_c13"
+  },
+  "train_0493": {
+    "group": "G01",
+    "eo_count": 5,
+    "ir_count": 12,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G01_c06"
+  },
+  "train_0494": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 64,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 2,
+    "subcluster": "G02_c07"
+  },
+  "train_0495": {
+    "group": "G07",
+    "eo_count": 3,
+    "ir_count": 2,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G07_c17"
+  },
+  "train_0496": {
+    "group": "G04",
+    "eo_count": 9,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 2,
+      "hs_module_crack": 1
+    },
+    "fold": 0,
+    "subcluster": "G04_c14"
+  },
+  "train_0497": {
+    "group": "G12",
+    "eo_count": 66,
+    "ir_count": 66,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G12_all"
+  },
+  "train_0498": {
+    "group": "G04",
+    "eo_count": 5,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G04_c01"
+  },
+  "train_0499": {
+    "group": "G04",
+    "eo_count": 10,
+    "ir_count": 10,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_cell_crack": 1
+    },
+    "fold": 0,
+    "subcluster": "G04_c05"
+  },
+  "train_0500": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 96,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 3,
+    "subcluster": "G02_c11"
+  },
+  "train_0501": {
+    "group": "G04",
+    "eo_count": 5,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 1
+    },
+    "fold": 3,
+    "subcluster": "G04_c12"
+  },
+  "train_0502": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 96,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 2,
+    "subcluster": "G02_c00"
+  },
+  "train_0503": {
+    "group": "G01",
+    "eo_count": 10,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G01_c04"
+  },
+  "train_0504": {
+    "group": "G01",
+    "eo_count": 5,
+    "ir_count": 4,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G01_c04"
+  },
+  "train_0505": {
+    "group": "G10",
+    "eo_count": 2,
+    "ir_count": 4,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G10_all"
+  },
+  "train_0506": {
+    "group": "G04",
+    "eo_count": 5,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 1
+    },
+    "fold": 3,
+    "subcluster": "G04_c12"
+  },
+  "train_0507": {
+    "group": "G01",
+    "eo_count": 5,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G01_c13"
+  },
+  "train_0508": {
+    "group": "G04",
+    "eo_count": 8,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 2,
+      "hs_module_crack": 1
+    },
+    "fold": 0,
+    "subcluster": "G04_c23"
+  },
+  "train_0509": {
+    "group": "G07",
+    "eo_count": 6,
+    "ir_count": 6,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G07_c10"
+  },
+  "train_0510": {
+    "group": "G04",
+    "eo_count": 10,
+    "ir_count": 10,
+    "cats": {
+      "crack_conductive": 2,
+      "hs_module_crack": 1
+    },
+    "fold": 3,
+    "subcluster": "G04_c17"
+  },
+  "train_0511": {
+    "group": "G01",
+    "eo_count": 10,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G01_c23"
+  },
+  "train_0512": {
+    "group": "G10",
+    "eo_count": 7,
+    "ir_count": 6,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G10_all"
+  },
+  "train_0513": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 96,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 2,
+    "subcluster": "G02_c00"
+  },
+  "train_0514": {
+    "group": "G04",
+    "eo_count": 10,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 2,
+      "hs_module_crack": 1
+    },
+    "fold": 1,
+    "subcluster": "G04_c02"
+  },
+  "train_0515": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 96,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 0,
+    "subcluster": "G02_c09"
+  },
+  "train_0516": {
+    "group": "G01",
+    "eo_count": 5,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G01_c04"
+  },
+  "train_0517": {
+    "group": "G01",
+    "eo_count": 9,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G01_c17"
+  },
+  "train_0518": {
+    "group": "G01",
+    "eo_count": 5,
+    "ir_count": 4,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G01_c02"
+  },
+  "train_0519": {
+    "group": "G01",
+    "eo_count": 5,
+    "ir_count": 4,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G01_c01"
+  },
+  "train_0520": {
+    "group": "G02",
+    "eo_count": 64,
+    "ir_count": 48,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 1,
+    "subcluster": "G02_c05"
+  },
+  "train_0521": {
+    "group": "G01",
+    "eo_count": 11,
+    "ir_count": 9,
+    "cats": {
+      "crack_surface": 1
+    },
+    "fold": 3,
+    "subcluster": "G01_c10"
+  },
+  "train_0522": {
+    "group": "G01",
+    "eo_count": 11,
+    "ir_count": 9,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G01_c10"
+  },
+  "train_0523": {
+    "group": "G04",
+    "eo_count": 8,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 1
+    },
+    "fold": 2,
+    "subcluster": "G04_c00"
+  },
+  "train_0524": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 96,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 2,
+    "subcluster": "G02_c10"
+  },
+  "train_0525": {
+    "group": "G04",
+    "eo_count": 8,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 1
+    },
+    "fold": 2,
+    "subcluster": "G04_c00"
+  },
+  "train_0526": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 96,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 2,
+    "subcluster": "G02_c00"
+  },
+  "train_0527": {
+    "group": "G02",
+    "eo_count": 80,
+    "ir_count": 64,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 1,
+    "subcluster": "G02_c06"
+  },
+  "train_0528": {
+    "group": "G04",
+    "eo_count": 7,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 2,
+      "hs_module_crack": 1
+    },
+    "fold": 0,
+    "subcluster": "G04_c16"
+  },
+  "train_0529": {
+    "group": "G10",
+    "eo_count": 4,
+    "ir_count": 2,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G10_all"
+  },
+  "train_0530": {
+    "group": "G09",
+    "eo_count": 90,
+    "ir_count": 90,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G09_all"
+  },
+  "train_0531": {
+    "group": "G01",
+    "eo_count": 8,
+    "ir_count": 3,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G01_c05"
+  },
+  "train_0532": {
+    "group": "G01",
+    "eo_count": 10,
+    "ir_count": 8,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 2,
+    "subcluster": "G01_c18"
+  },
+  "train_0533": {
+    "group": "G12",
+    "eo_count": 66,
+    "ir_count": 66,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G12_all"
+  },
+  "train_0534": {
+    "group": "G04",
+    "eo_count": 10,
+    "ir_count": 10,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_cell_crack": 1
+    },
+    "fold": 0,
+    "subcluster": "G04_c05"
+  },
+  "train_0535": {
+    "group": "G04",
+    "eo_count": 6,
+    "ir_count": 10,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 1
+    },
+    "fold": 3,
+    "subcluster": "G04_c10"
+  },
+  "train_0536": {
+    "group": "G04",
+    "eo_count": 7,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 2,
+      "hs_module_crack": 1
+    },
+    "fold": 0,
+    "subcluster": "G04_c16"
+  },
+  "train_0537": {
+    "group": "G01",
+    "eo_count": 10,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G01_c04"
+  },
+  "train_0538": {
+    "group": "G01",
+    "eo_count": 12,
+    "ir_count": 9,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G01_c11"
+  },
+  "train_0539": {
+    "group": "G01",
+    "eo_count": 5,
+    "ir_count": 4,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G01_c01"
+  },
+  "train_0540": {
+    "group": "G04",
+    "eo_count": 5,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 1
+    },
+    "fold": 3,
+    "subcluster": "G04_c12"
+  },
+  "train_0541": {
+    "group": "G01",
+    "eo_count": 5,
+    "ir_count": 5,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G01_c01"
+  },
+  "train_0542": {
+    "group": "G01",
+    "eo_count": 11,
+    "ir_count": 9,
+    "cats": {
+      "crack_surface": 1
+    },
+    "fold": 3,
+    "subcluster": "G01_c10"
+  },
+  "train_0543": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 72,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 0,
+    "subcluster": "G02_c17"
+  },
+  "train_0544": {
+    "group": "G01",
+    "eo_count": 11,
+    "ir_count": 10,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G01_c10"
+  },
+  "train_0545": {
+    "group": "G01",
+    "eo_count": 9,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G01_c11"
+  },
+  "train_0546": {
+    "group": "G09",
+    "eo_count": 90,
+    "ir_count": 98,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G09_all"
+  },
+  "train_0547": {
+    "group": "G01",
+    "eo_count": 11,
+    "ir_count": 9,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G01_c10"
+  },
+  "train_0548": {
+    "group": "G01",
+    "eo_count": 5,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G01_c04"
+  },
+  "train_0549": {
+    "group": "G11",
+    "eo_count": 24,
+    "ir_count": 19,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G11_all"
+  },
+  "train_0550": {
+    "group": "G04",
+    "eo_count": 4,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 1
+    },
+    "fold": 2,
+    "subcluster": "G04_c15"
+  },
+  "train_0551": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 72,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 1,
+    "subcluster": "G02_c08"
+  },
+  "train_0552": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 72,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 1,
+    "subcluster": "G02_c08"
+  },
+  "train_0553": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 72,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 0,
+    "subcluster": "G02_c13"
+  },
+  "train_0554": {
+    "group": "G11",
+    "eo_count": 16,
+    "ir_count": 15,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G11_all"
+  },
+  "train_0555": {
+    "group": "G07",
+    "eo_count": 6,
+    "ir_count": 6,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G07_c10"
+  },
+  "train_0556": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 72,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 1,
+    "subcluster": "G02_c08"
+  },
+  "train_0557": {
+    "group": "G07",
+    "eo_count": 6,
+    "ir_count": 6,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G07_c04"
+  },
+  "train_0558": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 72,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 0,
+    "subcluster": "G02_c13"
+  },
+  "train_0559": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 88,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 2,
+    "subcluster": "G02_c03"
+  },
+  "train_0560": {
+    "group": "G01",
+    "eo_count": 5,
+    "ir_count": 4,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G01_c04"
+  },
+  "train_0561": {
+    "group": "G07",
+    "eo_count": 3,
+    "ir_count": 2,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G07_c11"
+  },
+  "train_0562": {
+    "group": "G01",
+    "eo_count": 5,
+    "ir_count": 4,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G01_c08"
+  },
+  "train_0563": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 72,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 1,
+    "subcluster": "G02_c08"
+  },
+  "train_0564": {
+    "group": "G04",
+    "eo_count": 18,
+    "ir_count": 15,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G04_c07"
+  },
+  "train_0565": {
+    "group": "G01",
+    "eo_count": 10,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G01_c12"
+  },
+  "train_0566": {
+    "group": "G11",
+    "eo_count": 20,
+    "ir_count": 15,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G11_all"
+  },
+  "train_0567": {
+    "group": "G04",
+    "eo_count": 12,
+    "ir_count": 10,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G04_c07"
+  },
+  "train_0568": {
+    "group": "G01",
+    "eo_count": 5,
+    "ir_count": 9,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G01_c06"
+  },
+  "train_0569": {
+    "group": "G08",
+    "eo_count": 87,
+    "ir_count": 67,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G08_all"
+  },
+  "train_0570": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 96,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 0,
+    "subcluster": "G02_c09"
+  },
+  "train_0571": {
+    "group": "G04",
+    "eo_count": 10,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 2,
+      "hs_module_crack": 1
+    },
+    "fold": 1,
+    "subcluster": "G04_c02"
+  },
+  "train_0572": {
+    "group": "G04",
+    "eo_count": 8,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 1
+    },
+    "fold": 3,
+    "subcluster": "G04_c11"
+  },
+  "train_0573": {
+    "group": "G01",
+    "eo_count": 8,
+    "ir_count": 4,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G01_c03"
+  },
+  "train_0574": {
+    "group": "G10",
+    "eo_count": 12,
+    "ir_count": 12,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G10_all"
+  },
+  "train_0575": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 80,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 3,
+    "subcluster": "G02_c02"
+  },
+  "train_0576": {
+    "group": "G04",
+    "eo_count": 5,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 1
+    },
+    "fold": 3,
+    "subcluster": "G04_c12"
+  },
+  "train_0577": {
+    "group": "G10",
+    "eo_count": 7,
+    "ir_count": 6,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G10_all"
+  },
+  "train_0578": {
+    "group": "G04",
+    "eo_count": 10,
+    "ir_count": 10,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_cell_crack": 1
+    },
+    "fold": 0,
+    "subcluster": "G04_c05"
+  },
+  "train_0579": {
+    "group": "G02",
+    "eo_count": 88,
+    "ir_count": 72,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 0,
+    "subcluster": "G02_c21"
+  },
+  "train_0580": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 72,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 0,
+    "subcluster": "G02_c17"
+  },
+  "train_0581": {
+    "group": "G04",
+    "eo_count": 10,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 2,
+      "hs_module_crack": 1
+    },
+    "fold": 1,
+    "subcluster": "G04_c02"
+  },
+  "train_0582": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 72,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 1,
+    "subcluster": "G02_c08"
+  },
+  "train_0583": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 72,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 1,
+    "subcluster": "G02_c08"
+  },
+  "train_0584": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 64,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 2,
+    "subcluster": "G02_c07"
+  },
+  "train_0585": {
+    "group": "G01",
+    "eo_count": 5,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G01_c13"
+  },
+  "train_0586": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 72,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 0,
+    "subcluster": "G02_c17"
+  },
+  "train_0587": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 96,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 3,
+    "subcluster": "G02_c11"
+  },
+  "train_0588": {
+    "group": "G04",
+    "eo_count": 6,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G04_c18"
+  },
+  "train_0589": {
+    "group": "G03",
+    "eo_count": 28,
+    "ir_count": 23,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G03_c01"
+  },
+  "train_0590": {
+    "group": "G11",
+    "eo_count": 20,
+    "ir_count": 15,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G11_all"
+  },
+  "train_0591": {
+    "group": "G01",
+    "eo_count": 5,
+    "ir_count": 4,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G01_c18"
+  },
+  "train_0592": {
+    "group": "G01",
+    "eo_count": 10,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G01_c17"
+  },
+  "train_0593": {
+    "group": "G10",
+    "eo_count": 6,
+    "ir_count": 6,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G10_all"
+  },
+  "train_0594": {
+    "group": "G07",
+    "eo_count": 6,
+    "ir_count": 3,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G07_c18"
+  },
+  "train_0595": {
+    "group": "G01",
+    "eo_count": 5,
+    "ir_count": 4,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G01_c14"
+  },
+  "train_0596": {
+    "group": "G04",
+    "eo_count": 6,
+    "ir_count": 10,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 1
+    },
+    "fold": 3,
+    "subcluster": "G04_c10"
+  },
+  "train_0597": {
+    "group": "G04",
+    "eo_count": 4,
+    "ir_count": 9,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G04_c08"
+  },
+  "train_0598": {
+    "group": "G01",
+    "eo_count": 10,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G01_c11"
+  },
+  "train_0599": {
+    "group": "G10",
+    "eo_count": 9,
+    "ir_count": 9,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G10_all"
+  },
+  "train_0600": {
+    "group": "G01",
+    "eo_count": 11,
+    "ir_count": 9,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G01_c09"
+  },
+  "train_0601": {
+    "group": "G04",
+    "eo_count": 18,
+    "ir_count": 14,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G04_c07"
+  },
+  "train_0602": {
+    "group": "G01",
+    "eo_count": 17,
+    "ir_count": 10,
+    "cats": {
+      "crack_surface": 1
+    },
+    "fold": 0,
+    "subcluster": "G01_c17"
+  },
+  "train_0603": {
+    "group": "G04",
+    "eo_count": 10,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 2,
+      "hs_module_crack": 1
+    },
+    "fold": 1,
+    "subcluster": "G04_c02"
+  },
+  "train_0604": {
+    "group": "G01",
+    "eo_count": 12,
+    "ir_count": 10,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G01_c20"
+  },
+  "train_0605": {
+    "group": "G04",
+    "eo_count": 10,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 2,
+      "hs_module_crack": 1
+    },
+    "fold": 1,
+    "subcluster": "G04_c02"
+  },
+  "train_0606": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 96,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 0,
+    "subcluster": "G02_c09"
+  },
+  "train_0607": {
+    "group": "G10",
+    "eo_count": 2,
+    "ir_count": 2,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G10_all"
+  },
+  "train_0608": {
+    "group": "G01",
+    "eo_count": 8,
+    "ir_count": 6,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G01_c07"
+  },
+  "train_0609": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 96,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 3,
+    "subcluster": "G02_c11"
+  },
+  "train_0610": {
+    "group": "G01",
+    "eo_count": 10,
+    "ir_count": 8,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 2,
+    "subcluster": "G01_c18"
+  },
+  "train_0611": {
+    "group": "G02",
+    "eo_count": 56,
+    "ir_count": 40,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 3,
+    "subcluster": "G02_c04"
+  },
+  "train_0612": {
+    "group": "G12",
+    "eo_count": 66,
+    "ir_count": 66,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G12_all"
+  },
+  "train_0613": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 96,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 2,
+    "subcluster": "G02_c00"
+  },
+  "train_0614": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 96,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 3,
+    "subcluster": "G02_c01"
+  },
+  "train_0615": {
+    "group": "G04",
+    "eo_count": 8,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 1
+    },
+    "fold": 2,
+    "subcluster": "G04_c00"
+  },
+  "train_0616": {
+    "group": "G04",
+    "eo_count": 4,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 1
+    },
+    "fold": 2,
+    "subcluster": "G04_c15"
+  },
+  "train_0617": {
+    "group": "G04",
+    "eo_count": 10,
+    "ir_count": 10,
+    "cats": {
+      "crack_conductive": 2,
+      "hs_module_crack": 1
+    },
+    "fold": 3,
+    "subcluster": "G04_c17"
+  },
+  "train_0618": {
+    "group": "G04",
+    "eo_count": 8,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 1
+    },
+    "fold": 2,
+    "subcluster": "G04_c00"
+  },
+  "train_0619": {
+    "group": "G01",
+    "eo_count": 10,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G01_c04"
+  },
+  "train_0620": {
+    "group": "G04",
+    "eo_count": 5,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 1
+    },
+    "fold": 3,
+    "subcluster": "G04_c12"
+  },
+  "train_0621": {
+    "group": "G04",
+    "eo_count": 8,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 1
+    },
+    "fold": 2,
+    "subcluster": "G04_c00"
+  },
+  "train_0622": {
+    "group": "G06",
+    "eo_count": 120,
+    "ir_count": 88,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G06_all"
+  },
+  "train_0623": {
+    "group": "G01",
+    "eo_count": 10,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G01_c08"
+  },
+  "train_0624": {
+    "group": "G01",
+    "eo_count": 6,
+    "ir_count": 3,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G01_c00"
+  },
+  "train_0625": {
+    "group": "G01",
+    "eo_count": 5,
+    "ir_count": 8,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 1,
+    "subcluster": "G01_c12"
+  },
+  "train_0626": {
+    "group": "G04",
+    "eo_count": 5,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G04_c13"
+  },
+  "train_0627": {
+    "group": "G04",
+    "eo_count": 8,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 2,
+      "hs_module_crack": 1
+    },
+    "fold": 0,
+    "subcluster": "G04_c23"
+  },
+  "train_0628": {
+    "group": "G12",
+    "eo_count": 66,
+    "ir_count": 66,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G12_all"
+  },
+  "train_0629": {
+    "group": "G11",
+    "eo_count": 22,
+    "ir_count": 18,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G11_all"
+  },
+  "train_0630": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 96,
+    "cats": {
+      "hs_cell_crack": 1
+    },
+    "fold": 2,
+    "subcluster": "G02_c00"
+  },
+  "train_0631": {
+    "group": "G01",
+    "eo_count": 5,
+    "ir_count": 4,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G01_c14"
+  },
+  "train_0632": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 96,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 2,
+    "subcluster": "G02_c00"
+  },
+  "train_0633": {
+    "group": "G10",
+    "eo_count": 6,
+    "ir_count": 6,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G10_all"
+  },
+  "train_0634": {
+    "group": "G04",
+    "eo_count": 6,
+    "ir_count": 7,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G04_c09"
+  },
+  "train_0635": {
+    "group": "G01",
+    "eo_count": 5,
+    "ir_count": 4,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G01_c14"
+  },
+  "train_0636": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 72,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 1,
+    "subcluster": "G02_c08"
+  },
+  "train_0637": {
+    "group": "G01",
+    "eo_count": 10,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G01_c17"
+  },
+  "train_0638": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 64,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 2,
+    "subcluster": "G02_c07"
+  },
+  "train_0639": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 72,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 0,
+    "subcluster": "G02_c17"
+  },
+  "train_0640": {
+    "group": "G03",
+    "eo_count": 32,
+    "ir_count": 27,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G03_c01"
+  },
+  "train_0641": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 96,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 2,
+    "subcluster": "G02_c00"
+  },
+  "train_0642": {
+    "group": "G04",
+    "eo_count": 7,
+    "ir_count": 10,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_cell_crack": 1
+    },
+    "fold": 3,
+    "subcluster": "G04_c10"
+  },
+  "train_0643": {
+    "group": "G07",
+    "eo_count": 3,
+    "ir_count": 3,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G07_c05"
+  },
+  "train_0644": {
+    "group": "G04",
+    "eo_count": 7,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 2,
+      "hs_module_crack": 1
+    },
+    "fold": 0,
+    "subcluster": "G04_c16"
+  },
+  "train_0645": {
+    "group": "G04",
+    "eo_count": 10,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 2,
+      "hs_module_crack": 1
+    },
+    "fold": 1,
+    "subcluster": "G04_c02"
+  },
+  "train_0646": {
+    "group": "G04",
+    "eo_count": 8,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 1
+    },
+    "fold": 2,
+    "subcluster": "G04_c00"
+  },
+  "train_0647": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 72,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 1,
+    "subcluster": "G02_c08"
+  },
+  "train_0648": {
+    "group": "G07",
+    "eo_count": 6,
+    "ir_count": 6,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G07_c04"
+  },
+  "train_0649": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 96,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 2,
+    "subcluster": "G02_c00"
+  },
+  "train_0650": {
+    "group": "G11",
+    "eo_count": 20,
+    "ir_count": 15,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G11_all"
+  },
+  "train_0651": {
+    "group": "G01",
+    "eo_count": 11,
+    "ir_count": 10,
+    "cats": {
+      "crack_surface": 1
+    },
+    "fold": 2,
+    "subcluster": "G01_c16"
+  },
+  "train_0652": {
+    "group": "G04",
+    "eo_count": 9,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 2,
+      "hs_module_crack": 1
+    },
+    "fold": 0,
+    "subcluster": "G04_c14"
+  },
+  "train_0653": {
+    "group": "G03",
+    "eo_count": 24,
+    "ir_count": 20,
+    "cats": {
+      "hs_diode_string": 2
+    },
+    "fold": 0,
+    "subcluster": "G03_c00"
+  },
+  "train_0654": {
+    "group": "G01",
+    "eo_count": 10,
+    "ir_count": 9,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G01_c22"
+  },
+  "train_0655": {
+    "group": "G01",
+    "eo_count": 5,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G01_c01"
+  },
+  "train_0656": {
+    "group": "G04",
+    "eo_count": 5,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 1
+    },
+    "fold": 3,
+    "subcluster": "G04_c12"
+  },
+  "train_0657": {
+    "group": "G10",
+    "eo_count": 9,
+    "ir_count": 9,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G10_all"
+  },
+  "train_0658": {
+    "group": "G04",
+    "eo_count": 10,
+    "ir_count": 10,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_cell_crack": 1
+    },
+    "fold": 0,
+    "subcluster": "G04_c05"
+  },
+  "train_0659": {
+    "group": "G01",
+    "eo_count": 5,
+    "ir_count": 4,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G01_c14"
+  },
+  "train_0660": {
+    "group": "G04",
+    "eo_count": 8,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 1
+    },
+    "fold": 2,
+    "subcluster": "G04_c00"
+  },
+  "train_0661": {
+    "group": "G07",
+    "eo_count": 6,
+    "ir_count": 6,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G07_c00"
+  },
+  "train_0662": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 72,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 1,
+    "subcluster": "G02_c08"
+  },
+  "train_0663": {
+    "group": "G05",
+    "eo_count": 32,
+    "ir_count": 32,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G05_all"
+  },
+  "train_0664": {
+    "group": "G04",
+    "eo_count": 10,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 2,
+      "hs_module_crack": 1
+    },
+    "fold": 1,
+    "subcluster": "G04_c02"
+  },
+  "train_0665": {
+    "group": "G01",
+    "eo_count": 5,
+    "ir_count": 4,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G01_c14"
+  },
+  "train_0666": {
+    "group": "G03",
+    "eo_count": 12,
+    "ir_count": 9,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G03_c05"
+  },
+  "train_0667": {
+    "group": "G01",
+    "eo_count": 11,
+    "ir_count": 9,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G01_c10"
+  },
+  "train_0668": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 72,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 0,
+    "subcluster": "G02_c17"
+  },
+  "train_0669": {
+    "group": "G07",
+    "eo_count": 3,
+    "ir_count": 6,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G07_c07"
+  },
+  "train_0670": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 96,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 3,
+    "subcluster": "G02_c01"
+  },
+  "train_0671": {
+    "group": "G01",
+    "eo_count": 11,
+    "ir_count": 9,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G01_c10"
+  },
+  "train_0672": {
+    "group": "G04",
+    "eo_count": 5,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 1
+    },
+    "fold": 3,
+    "subcluster": "G04_c12"
+  },
+  "train_0673": {
+    "group": "G04",
+    "eo_count": 5,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 1
+    },
+    "fold": 1,
+    "subcluster": "G04_c02"
+  },
+  "train_0674": {
+    "group": "G04",
+    "eo_count": 18,
+    "ir_count": 10,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G04_c03"
+  },
+  "train_0675": {
+    "group": "G10",
+    "eo_count": 9,
+    "ir_count": 6,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G10_all"
+  },
+  "train_0676": {
+    "group": "G01",
+    "eo_count": 11,
+    "ir_count": 10,
+    "cats": {
+      "crack_surface": 1
+    },
+    "fold": 2,
+    "subcluster": "G01_c16"
+  },
+  "train_0677": {
+    "group": "G04",
+    "eo_count": 12,
+    "ir_count": 10,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G04_c07"
+  },
+  "train_0678": {
+    "group": "G04",
+    "eo_count": 6,
+    "ir_count": 6,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G04_c19"
+  },
+  "train_0679": {
+    "group": "G11",
+    "eo_count": 24,
+    "ir_count": 21,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G11_all"
+  },
+  "train_0680": {
+    "group": "G07",
+    "eo_count": 6,
+    "ir_count": 6,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G07_c00"
+  },
+  "train_0681": {
+    "group": "G07",
+    "eo_count": 3,
+    "ir_count": 3,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G07_c06"
+  },
+  "train_0682": {
+    "group": "G04",
+    "eo_count": 10,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 2,
+      "hs_module_crack": 1
+    },
+    "fold": 1,
+    "subcluster": "G04_c02"
+  },
+  "train_0683": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 72,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 1,
+    "subcluster": "G02_c08"
+  },
+  "train_0684": {
+    "group": "G01",
+    "eo_count": 6,
+    "ir_count": 3,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G01_c00"
+  },
+  "train_0685": {
+    "group": "G01",
+    "eo_count": 11,
+    "ir_count": 9,
+    "cats": {
+      "crack_surface": 1
+    },
+    "fold": 3,
+    "subcluster": "G01_c10"
+  },
+  "train_0686": {
+    "group": "G04",
+    "eo_count": 12,
+    "ir_count": 10,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G04_c07"
+  },
+  "train_0687": {
+    "group": "G11",
+    "eo_count": 23,
+    "ir_count": 18,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G11_all"
+  },
+  "train_0688": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 93,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 2,
+    "subcluster": "G02_c10"
+  },
+  "train_0689": {
+    "group": "G10",
+    "eo_count": 11,
+    "ir_count": 10,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G10_all"
+  },
+  "train_0690": {
+    "group": "G04",
+    "eo_count": 7,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 2,
+      "hs_module_crack": 1
+    },
+    "fold": 0,
+    "subcluster": "G04_c16"
+  },
+  "train_0691": {
+    "group": "G09",
+    "eo_count": 90,
+    "ir_count": 78,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G09_all"
+  },
+  "train_0692": {
+    "group": "G11",
+    "eo_count": 24,
+    "ir_count": 18,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G11_all"
+  },
+  "train_0693": {
+    "group": "G01",
+    "eo_count": 10,
+    "ir_count": 10,
+    "cats": {
+      "crack_surface": 1
+    },
+    "fold": 1,
+    "subcluster": "G01_c11"
+  },
+  "train_0694": {
+    "group": "G07",
+    "eo_count": 5,
+    "ir_count": 6,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G07_c09"
+  },
+  "train_0695": {
+    "group": "G08",
+    "eo_count": 88,
+    "ir_count": 66,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G08_all"
+  },
+  "train_0696": {
+    "group": "G01",
+    "eo_count": 8,
+    "ir_count": 4,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G01_c17"
+  },
+  "train_0697": {
+    "group": "G01",
+    "eo_count": 11,
+    "ir_count": 10,
+    "cats": {
+      "crack_surface": 1
+    },
+    "fold": 2,
+    "subcluster": "G01_c16"
+  },
+  "train_0698": {
+    "group": "G01",
+    "eo_count": 10,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G01_c08"
+  },
+  "train_0699": {
+    "group": "G04",
+    "eo_count": 4,
+    "ir_count": 9,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G04_c08"
+  },
+  "train_0700": {
+    "group": "G01",
+    "eo_count": 6,
+    "ir_count": 9,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G01_c21"
+  },
+  "train_0701": {
+    "group": "G01",
+    "eo_count": 11,
+    "ir_count": 9,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G01_c10"
+  },
+  "train_0702": {
+    "group": "G04",
+    "eo_count": 8,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 2,
+      "hs_module_crack": 1
+    },
+    "fold": 0,
+    "subcluster": "G04_c23"
+  },
+  "train_0703": {
+    "group": "G01",
+    "eo_count": 6,
+    "ir_count": 3,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G01_c03"
+  },
+  "train_0704": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 96,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 3,
+    "subcluster": "G02_c11"
+  },
+  "train_0705": {
+    "group": "G01",
+    "eo_count": 5,
+    "ir_count": 4,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G01_c04"
+  },
+  "train_0706": {
+    "group": "G04",
+    "eo_count": 10,
+    "ir_count": 10,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 1
+    },
+    "fold": 0,
+    "subcluster": "G04_c05"
+  },
+  "train_0707": {
+    "group": "G01",
+    "eo_count": 8,
+    "ir_count": 3,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G01_c02"
+  },
+  "train_0708": {
+    "group": "G04",
+    "eo_count": 5,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G04_c01"
+  },
+  "train_0709": {
+    "group": "G01",
+    "eo_count": 5,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G01_c08"
+  },
+  "train_0710": {
+    "group": "G07",
+    "eo_count": 3,
+    "ir_count": 2,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G07_c11"
+  },
+  "train_0711": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 96,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 3,
+    "subcluster": "G02_c01"
+  },
+  "train_0712": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 96,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 3,
+    "subcluster": "G02_c01"
+  },
+  "train_0713": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 72,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 0,
+    "subcluster": "G02_c17"
+  },
+  "train_0714": {
+    "group": "G01",
+    "eo_count": 10,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G01_c11"
+  },
+  "train_0715": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 72,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 1,
+    "subcluster": "G02_c08"
+  },
+  "train_0716": {
+    "group": "G07",
+    "eo_count": 5,
+    "ir_count": 3,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G07_c02"
+  },
+  "train_0717": {
+    "group": "G04",
+    "eo_count": 8,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 1
+    },
+    "fold": 2,
+    "subcluster": "G04_c00"
+  },
+  "train_0718": {
+    "group": "G07",
+    "eo_count": 6,
+    "ir_count": 6,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G07_c02"
+  },
+  "train_0719": {
+    "group": "G11",
+    "eo_count": 28,
+    "ir_count": 18,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G11_all"
+  },
+  "train_0720": {
+    "group": "G01",
+    "eo_count": 11,
+    "ir_count": 10,
+    "cats": {
+      "crack_surface": 1
+    },
+    "fold": 2,
+    "subcluster": "G01_c16"
+  },
+  "train_0721": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 96,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 3,
+    "subcluster": "G02_c01"
+  },
+  "train_0722": {
+    "group": "G01",
+    "eo_count": 10,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G01_c18"
+  },
+  "train_0723": {
+    "group": "G04",
+    "eo_count": 5,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G04_c01"
+  },
+  "train_0724": {
+    "group": "G01",
+    "eo_count": 7,
+    "ir_count": 3,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G01_c03"
+  },
+  "train_0725": {
+    "group": "G06",
+    "eo_count": 128,
+    "ir_count": 88,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G06_all"
+  },
+  "train_0726": {
+    "group": "G10",
+    "eo_count": 2,
+    "ir_count": 2,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G10_all"
+  },
+  "train_0727": {
+    "group": "G04",
+    "eo_count": 9,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 2,
+      "hs_module_crack": 1
+    },
+    "fold": 0,
+    "subcluster": "G04_c14"
+  },
+  "train_0728": {
+    "group": "G04",
+    "eo_count": 6,
+    "ir_count": 6,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G04_c19"
+  },
+  "train_0729": {
+    "group": "G09",
+    "eo_count": 90,
+    "ir_count": 90,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G09_all"
+  },
+  "train_0730": {
+    "group": "G10",
+    "eo_count": 9,
+    "ir_count": 9,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G10_all"
+  },
+  "train_0731": {
+    "group": "G11",
+    "eo_count": 20,
+    "ir_count": 15,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G11_all"
+  },
+  "train_0732": {
+    "group": "G03",
+    "eo_count": 39,
+    "ir_count": 24,
+    "cats": {
+      "hs_diode_string": 2
+    },
+    "fold": 0,
+    "subcluster": "G03_c00"
+  },
+  "train_0733": {
+    "group": "G04",
+    "eo_count": 7,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 2,
+      "hs_module_crack": 1
+    },
+    "fold": 0,
+    "subcluster": "G04_c16"
+  },
+  "train_0734": {
+    "group": "G01",
+    "eo_count": 11,
+    "ir_count": 10,
+    "cats": {
+      "crack_surface": 1
+    },
+    "fold": 2,
+    "subcluster": "G01_c16"
+  },
+  "train_0735": {
+    "group": "G01",
+    "eo_count": 10,
+    "ir_count": 9,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G01_c13"
+  },
+  "train_0736": {
+    "group": "G04",
+    "eo_count": 10,
+    "ir_count": 10,
+    "cats": {
+      "crack_conductive": 2,
+      "hs_module_crack": 1
+    },
+    "fold": 3,
+    "subcluster": "G04_c17"
+  },
+  "train_0737": {
+    "group": "G01",
+    "eo_count": 10,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G01_c04"
+  },
+  "train_0738": {
+    "group": "G04",
+    "eo_count": 10,
+    "ir_count": 10,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_cell_crack": 1
+    },
+    "fold": 0,
+    "subcluster": "G04_c05"
+  },
+  "train_0739": {
+    "group": "G07",
+    "eo_count": 6,
+    "ir_count": 6,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G07_c09"
+  },
+  "train_0740": {
+    "group": "G01",
+    "eo_count": 5,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G01_c12"
+  },
+  "train_0741": {
+    "group": "G01",
+    "eo_count": 8,
+    "ir_count": 6,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G01_c07"
+  },
+  "train_0742": {
+    "group": "G04",
+    "eo_count": 18,
+    "ir_count": 9,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G04_c07"
+  },
+  "train_0743": {
+    "group": "G01",
+    "eo_count": 5,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G01_c04"
+  },
+  "train_0744": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 97,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 2,
+    "subcluster": "G02_c10"
+  },
+  "train_0745": {
+    "group": "G01",
+    "eo_count": 12,
+    "ir_count": 10,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G01_c20"
+  },
+  "train_0746": {
+    "group": "G04",
+    "eo_count": 4,
+    "ir_count": 7,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G04_c04"
+  },
+  "train_0747": {
+    "group": "G09",
+    "eo_count": 90,
+    "ir_count": 85,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G09_all"
+  },
+  "train_0748": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 96,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 0,
+    "subcluster": "G02_c09"
+  },
+  "train_0749": {
+    "group": "G01",
+    "eo_count": 8,
+    "ir_count": 6,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G01_c07"
+  },
+  "train_0750": {
+    "group": "G04",
+    "eo_count": 8,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 1
+    },
+    "fold": 2,
+    "subcluster": "G04_c00"
+  },
+  "train_0751": {
+    "group": "G01",
+    "eo_count": 10,
+    "ir_count": 9,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G01_c22"
+  },
+  "train_0752": {
+    "group": "G04",
+    "eo_count": 7,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 2,
+      "hs_module_crack": 1
+    },
+    "fold": 0,
+    "subcluster": "G04_c16"
+  },
+  "train_0753": {
+    "group": "G12",
+    "eo_count": 66,
+    "ir_count": 66,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G12_all"
+  },
+  "train_0754": {
+    "group": "G01",
+    "eo_count": 10,
+    "ir_count": 9,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G01_c22"
+  },
+  "train_0755": {
+    "group": "G01",
+    "eo_count": 9,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G01_c17"
+  },
+  "train_0756": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 72,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 1,
+    "subcluster": "G02_c08"
+  },
+  "train_0757": {
+    "group": "G10",
+    "eo_count": 6,
+    "ir_count": 6,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G10_all"
+  },
+  "train_0758": {
+    "group": "G04",
+    "eo_count": 8,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 1
+    },
+    "fold": 2,
+    "subcluster": "G04_c00"
+  },
+  "train_0759": {
+    "group": "G10",
+    "eo_count": 2,
+    "ir_count": 2,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G10_all"
+  },
+  "train_0760": {
+    "group": "G03",
+    "eo_count": 34,
+    "ir_count": 19,
+    "cats": {
+      "hs_diode_string": 2
+    },
+    "fold": 3,
+    "subcluster": "G03_c06"
+  },
+  "train_0761": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 72,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 1,
+    "subcluster": "G02_c08"
+  },
+  "train_0762": {
+    "group": "G12",
+    "eo_count": 66,
+    "ir_count": 66,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G12_all"
+  },
+  "train_0763": {
+    "group": "G04",
+    "eo_count": 8,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 1
+    },
+    "fold": 2,
+    "subcluster": "G04_c00"
+  },
+  "train_0764": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 97,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 3,
+    "subcluster": "G02_c11"
+  },
+  "train_0765": {
+    "group": "G02",
+    "eo_count": 72,
+    "ir_count": 56,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 3,
+    "subcluster": "G02_c12"
+  },
+  "train_0766": {
+    "group": "G01",
+    "eo_count": 11,
+    "ir_count": 9,
+    "cats": {
+      "crack_surface": 1
+    },
+    "fold": 3,
+    "subcluster": "G01_c10"
+  },
+  "train_0767": {
+    "group": "G01",
+    "eo_count": 10,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G01_c04"
+  },
+  "train_0768": {
+    "group": "G04",
+    "eo_count": 5,
+    "ir_count": 9,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G04_c13"
+  },
+  "train_0769": {
+    "group": "G01",
+    "eo_count": 9,
+    "ir_count": 3,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G01_c02"
+  },
+  "train_0770": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 88,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 2,
+    "subcluster": "G02_c03"
+  },
+  "train_0771": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 72,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 0,
+    "subcluster": "G02_c13"
+  },
+  "train_0772": {
+    "group": "G07",
+    "eo_count": 6,
+    "ir_count": 6,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G07_c13"
+  },
+  "train_0773": {
+    "group": "G04",
+    "eo_count": 10,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 2,
+      "hs_module_crack": 1
+    },
+    "fold": 1,
+    "subcluster": "G04_c02"
+  },
+  "train_0774": {
+    "group": "G04",
+    "eo_count": 8,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 1
+    },
+    "fold": 2,
+    "subcluster": "G04_c00"
+  },
+  "train_0775": {
+    "group": "G04",
+    "eo_count": 5,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 1
+    },
+    "fold": 3,
+    "subcluster": "G04_c12"
+  },
+  "train_0776": {
+    "group": "G11",
+    "eo_count": 20,
+    "ir_count": 15,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G11_all"
+  },
+  "train_0777": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 88,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 2,
+    "subcluster": "G02_c03"
+  },
+  "train_0778": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 72,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 1,
+    "subcluster": "G02_c08"
+  },
+  "train_0779": {
+    "group": "G07",
+    "eo_count": 6,
+    "ir_count": 6,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G07_c13"
+  },
+  "train_0780": {
+    "group": "G04",
+    "eo_count": 8,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 1
+    },
+    "fold": 2,
+    "subcluster": "G04_c00"
+  },
+  "train_0781": {
+    "group": "G04",
+    "eo_count": 10,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 2,
+      "hs_module_crack": 1
+    },
+    "fold": 1,
+    "subcluster": "G04_c02"
+  },
+  "train_0782": {
+    "group": "G07",
+    "eo_count": 6,
+    "ir_count": 6,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G07_c04"
+  },
+  "train_0783": {
+    "group": "G01",
+    "eo_count": 5,
+    "ir_count": 4,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G01_c08"
+  },
+  "train_0784": {
+    "group": "G01",
+    "eo_count": 10,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G01_c11"
+  },
+  "train_0785": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 97,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 1,
+    "subcluster": "G02_c15"
+  },
+  "train_0786": {
+    "group": "G01",
+    "eo_count": 5,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G01_c01"
+  },
+  "train_0787": {
+    "group": "G01",
+    "eo_count": 5,
+    "ir_count": 4,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G01_c01"
+  },
+  "train_0788": {
+    "group": "G12",
+    "eo_count": 66,
+    "ir_count": 66,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G12_all"
+  },
+  "train_0789": {
+    "group": "G01",
+    "eo_count": 11,
+    "ir_count": 9,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G01_c10"
+  },
+  "train_0790": {
+    "group": "G03",
+    "eo_count": 26,
+    "ir_count": 18,
+    "cats": {
+      "hs_diode_string": 2
+    },
+    "fold": 3,
+    "subcluster": "G03_c03"
+  },
+  "train_0791": {
+    "group": "G01",
+    "eo_count": 5,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G01_c04"
+  },
+  "train_0792": {
+    "group": "G04",
+    "eo_count": 10,
+    "ir_count": 10,
+    "cats": {
+      "crack_conductive": 2,
+      "hs_module_crack": 1
+    },
+    "fold": 3,
+    "subcluster": "G04_c17"
+  },
+  "train_0793": {
+    "group": "G01",
+    "eo_count": 8,
+    "ir_count": 4,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G01_c19"
+  },
+  "train_0794": {
+    "group": "G03",
+    "eo_count": 40,
+    "ir_count": 30,
+    "cats": {
+      "hs_diode_string": 2
+    },
+    "fold": 0,
+    "subcluster": "G03_c00"
+  },
+  "train_0795": {
+    "group": "G04",
+    "eo_count": 5,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 1
+    },
+    "fold": 3,
+    "subcluster": "G04_c12"
+  },
+  "train_0796": {
+    "group": "G04",
+    "eo_count": 8,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 1
+    },
+    "fold": 2,
+    "subcluster": "G04_c00"
+  },
+  "train_0797": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 64,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 2,
+    "subcluster": "G02_c07"
+  },
+  "train_0798": {
+    "group": "G04",
+    "eo_count": 6,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G04_c21"
+  },
+  "train_0799": {
+    "group": "G04",
+    "eo_count": 5,
+    "ir_count": 10,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G04_c20"
+  },
+  "train_0800": {
+    "group": "G11",
+    "eo_count": 22,
+    "ir_count": 18,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G11_all"
+  },
+  "train_0801": {
+    "group": "G01",
+    "eo_count": 11,
+    "ir_count": 9,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G01_c10"
+  },
+  "train_0802": {
+    "group": "G01",
+    "eo_count": 11,
+    "ir_count": 9,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G01_c09"
+  },
+  "train_0803": {
+    "group": "G01",
+    "eo_count": 5,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G01_c01"
+  },
+  "train_0804": {
+    "group": "G01",
+    "eo_count": 10,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G01_c04"
+  },
+  "train_0805": {
+    "group": "G01",
+    "eo_count": 6,
+    "ir_count": 4,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G01_c19"
+  },
+  "train_0806": {
+    "group": "G10",
+    "eo_count": 3,
+    "ir_count": 2,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G10_all"
+  },
+  "train_0807": {
+    "group": "G12",
+    "eo_count": 66,
+    "ir_count": 66,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G12_all"
+  },
+  "train_0808": {
+    "group": "G04",
+    "eo_count": 6,
+    "ir_count": 6,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G04_c19"
+  },
+  "train_0809": {
+    "group": "G01",
+    "eo_count": 10,
+    "ir_count": 8,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 2,
+    "subcluster": "G01_c18"
+  },
+  "train_0810": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 72,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 0,
+    "subcluster": "G02_c17"
+  },
+  "train_0811": {
+    "group": "G07",
+    "eo_count": 5,
+    "ir_count": 2,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G07_c15"
+  },
+  "train_0812": {
+    "group": "G04",
+    "eo_count": 8,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 1
+    },
+    "fold": 2,
+    "subcluster": "G04_c00"
+  },
+  "train_0813": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 72,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 1,
+    "subcluster": "G02_c08"
+  },
+  "train_0814": {
+    "group": "G12",
+    "eo_count": 66,
+    "ir_count": 66,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G12_all"
+  },
+  "train_0815": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 96,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 0,
+    "subcluster": "G02_c09"
+  },
+  "train_0816": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 74,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 2,
+    "subcluster": "G02_c18"
+  },
+  "train_0817": {
+    "group": "G04",
+    "eo_count": 8,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 1
+    },
+    "fold": 3,
+    "subcluster": "G04_c11"
+  },
+  "train_0818": {
+    "group": "G01",
+    "eo_count": 10,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G01_c04"
+  },
+  "train_0819": {
+    "group": "G01",
+    "eo_count": 11,
+    "ir_count": 10,
+    "cats": {
+      "crack_surface": 1
+    },
+    "fold": 2,
+    "subcluster": "G01_c16"
+  },
+  "train_0820": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 96,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G02_c00"
+  },
+  "train_0821": {
+    "group": "G01",
+    "eo_count": 5,
+    "ir_count": 12,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G01_c12"
+  },
+  "train_0822": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 64,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 2,
+    "subcluster": "G02_c07"
+  },
+  "train_0823": {
+    "group": "G04",
+    "eo_count": 4,
+    "ir_count": 6,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G04_c08"
+  },
+  "train_0824": {
+    "group": "G04",
+    "eo_count": 5,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 1
+    },
+    "fold": 3,
+    "subcluster": "G04_c12"
+  },
+  "train_0825": {
+    "group": "G11",
+    "eo_count": 13,
+    "ir_count": 15,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G11_all"
+  },
+  "train_0826": {
+    "group": "G04",
+    "eo_count": 8,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 1
+    },
+    "fold": 2,
+    "subcluster": "G04_c00"
+  },
+  "train_0827": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 72,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 0,
+    "subcluster": "G02_c17"
+  },
+  "train_0828": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 96,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 2,
+    "subcluster": "G02_c00"
+  },
+  "train_0829": {
+    "group": "G04",
+    "eo_count": 8,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 1
+    },
+    "fold": 2,
+    "subcluster": "G04_c00"
+  },
+  "train_0830": {
+    "group": "G07",
+    "eo_count": 3,
+    "ir_count": 3,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G07_c16"
+  },
+  "train_0831": {
+    "group": "G01",
+    "eo_count": 5,
+    "ir_count": 4,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G01_c18"
+  },
+  "train_0832": {
+    "group": "G11",
+    "eo_count": 17,
+    "ir_count": 12,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G11_all"
+  },
+  "train_0833": {
+    "group": "G09",
+    "eo_count": 90,
+    "ir_count": 84,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G09_all"
+  },
+  "train_0834": {
+    "group": "G10",
+    "eo_count": 11,
+    "ir_count": 10,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G10_all"
+  },
+  "train_0835": {
+    "group": "G01",
+    "eo_count": 5,
+    "ir_count": 5,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G01_c15"
+  },
+  "train_0836": {
+    "group": "G04",
+    "eo_count": 7,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 2,
+      "hs_module_crack": 1
+    },
+    "fold": 0,
+    "subcluster": "G04_c16"
+  },
+  "train_0837": {
+    "group": "G01",
+    "eo_count": 10,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G01_c08"
+  },
+  "train_0838": {
+    "group": "G01",
+    "eo_count": 10,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G01_c08"
+  },
+  "train_0839": {
+    "group": "G01",
+    "eo_count": 11,
+    "ir_count": 10,
+    "cats": {
+      "crack_surface": 1
+    },
+    "fold": 2,
+    "subcluster": "G01_c16"
+  },
+  "train_0840": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 72,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 1,
+    "subcluster": "G02_c08"
+  },
+  "train_0841": {
+    "group": "G04",
+    "eo_count": 5,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 1
+    },
+    "fold": 1,
+    "subcluster": "G04_c01"
+  },
+  "train_0842": {
+    "group": "G04",
+    "eo_count": 5,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 1
+    },
+    "fold": 2,
+    "subcluster": "G04_c15"
+  },
+  "train_0843": {
+    "group": "G04",
+    "eo_count": 8,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 2,
+      "hs_module_crack": 1
+    },
+    "fold": 0,
+    "subcluster": "G04_c23"
+  },
+  "train_0844": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 64,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 2,
+    "subcluster": "G02_c07"
+  },
+  "train_0845": {
+    "group": "G01",
+    "eo_count": 8,
+    "ir_count": 4,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G01_c03"
+  },
+  "train_0846": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 96,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 3,
+    "subcluster": "G02_c11"
+  },
+  "train_0847": {
+    "group": "G07",
+    "eo_count": 6,
+    "ir_count": 6,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G07_c09"
+  },
+  "train_0848": {
+    "group": "G01",
+    "eo_count": 7,
+    "ir_count": 5,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G01_c07"
+  },
+  "train_0849": {
+    "group": "G10",
+    "eo_count": 3,
+    "ir_count": 2,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G10_all"
+  },
+  "train_0850": {
+    "group": "G01",
+    "eo_count": 6,
+    "ir_count": 9,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G01_c21"
+  },
+  "train_0851": {
+    "group": "G04",
+    "eo_count": 12,
+    "ir_count": 10,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G04_c07"
+  },
+  "train_0852": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 96,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 0,
+    "subcluster": "G02_c09"
+  },
+  "train_0853": {
+    "group": "G01",
+    "eo_count": 10,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G01_c13"
+  },
+  "train_0854": {
+    "group": "G01",
+    "eo_count": 9,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G01_c08"
+  },
+  "train_0855": {
+    "group": "G01",
+    "eo_count": 10,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G01_c23"
+  },
+  "train_0856": {
+    "group": "G10",
+    "eo_count": 11,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G10_all"
+  },
+  "train_0857": {
+    "group": "G01",
+    "eo_count": 11,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G01_c23"
+  },
+  "train_0858": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 72,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 1,
+    "subcluster": "G02_c08"
+  },
+  "train_0859": {
+    "group": "G04",
+    "eo_count": 5,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G04_c01"
+  },
+  "train_0860": {
+    "group": "G04",
+    "eo_count": 5,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 1
+    },
+    "fold": 3,
+    "subcluster": "G04_c12"
+  },
+  "train_0861": {
+    "group": "G01",
+    "eo_count": 5,
+    "ir_count": 9,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G01_c12"
+  },
+  "train_0862": {
+    "group": "G04",
+    "eo_count": 6,
+    "ir_count": 6,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G04_c19"
+  },
+  "train_0863": {
+    "group": "G01",
+    "eo_count": 5,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G01_c06"
+  },
+  "train_0864": {
+    "group": "G08",
+    "eo_count": 78,
+    "ir_count": 60,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G08_all"
+  },
+  "train_0865": {
+    "group": "G11",
+    "eo_count": 22,
+    "ir_count": 18,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G11_all"
+  },
+  "train_0866": {
+    "group": "G04",
+    "eo_count": 8,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 1
+    },
+    "fold": 2,
+    "subcluster": "G04_c00"
+  },
+  "train_0867": {
+    "group": "G01",
+    "eo_count": 10,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G01_c23"
+  },
+  "train_0868": {
+    "group": "G04",
+    "eo_count": 10,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 2,
+      "hs_module_crack": 1
+    },
+    "fold": 1,
+    "subcluster": "G04_c02"
+  },
+  "train_0869": {
+    "group": "G04",
+    "eo_count": 7,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 2,
+      "hs_module_crack": 1
+    },
+    "fold": 0,
+    "subcluster": "G04_c16"
+  },
+  "train_0870": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 96,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 0,
+    "subcluster": "G02_c09"
+  },
+  "train_0871": {
+    "group": "G03",
+    "eo_count": 24,
+    "ir_count": 18,
+    "cats": {
+      "hs_diode_string": 2
+    },
+    "fold": 0,
+    "subcluster": "G03_c00"
+  },
+  "train_0872": {
+    "group": "G04",
+    "eo_count": 6,
+    "ir_count": 6,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G04_c19"
+  },
+  "train_0873": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 96,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 0,
+    "subcluster": "G02_c09"
+  },
+  "train_0874": {
+    "group": "G10",
+    "eo_count": 4,
+    "ir_count": 2,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G10_all"
+  },
+  "train_0875": {
+    "group": "G01",
+    "eo_count": 8,
+    "ir_count": 4,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G01_c19"
+  },
+  "train_0876": {
+    "group": "G01",
+    "eo_count": 10,
+    "ir_count": 12,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G01_c06"
+  },
+  "train_0877": {
+    "group": "G10",
+    "eo_count": 9,
+    "ir_count": 9,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G10_all"
+  },
+  "train_0878": {
+    "group": "G01",
+    "eo_count": 11,
+    "ir_count": 10,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G01_c09"
+  },
+  "train_0879": {
+    "group": "G04",
+    "eo_count": 8,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 2,
+      "hs_module_crack": 1
+    },
+    "fold": 0,
+    "subcluster": "G04_c23"
+  },
+  "train_0880": {
+    "group": "G11",
+    "eo_count": 22,
+    "ir_count": 18,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G11_all"
+  },
+  "train_0881": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 96,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 2,
+    "subcluster": "G02_c00"
+  },
+  "train_0882": {
+    "group": "G04",
+    "eo_count": 5,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 1
+    },
+    "fold": 3,
+    "subcluster": "G04_c12"
+  },
+  "train_0883": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 96,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 0,
+    "subcluster": "G02_c09"
+  },
+  "train_0884": {
+    "group": "G01",
+    "eo_count": 11,
+    "ir_count": 9,
+    "cats": {
+      "crack_surface": 1
+    },
+    "fold": 3,
+    "subcluster": "G01_c10"
+  },
+  "train_0885": {
+    "group": "G05",
+    "eo_count": 32,
+    "ir_count": 32,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G05_all"
+  },
+  "train_0886": {
+    "group": "G10",
+    "eo_count": 8,
+    "ir_count": 6,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G10_all"
+  },
+  "train_0887": {
+    "group": "G01",
+    "eo_count": 11,
+    "ir_count": 9,
+    "cats": {
+      "crack_surface": 1
+    },
+    "fold": 3,
+    "subcluster": "G01_c10"
+  },
+  "train_0888": {
+    "group": "G11",
+    "eo_count": 24,
+    "ir_count": 18,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G11_all"
+  },
+  "train_0889": {
+    "group": "G10",
+    "eo_count": 9,
+    "ir_count": 9,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G10_all"
+  },
+  "train_0890": {
+    "group": "G01",
+    "eo_count": 5,
+    "ir_count": 9,
+    "cats": {
+      "crack_surface": 1
+    },
+    "fold": 0,
+    "subcluster": "G01_c15"
+  },
+  "train_0891": {
+    "group": "G10",
+    "eo_count": 4,
+    "ir_count": 2,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G10_all"
+  },
+  "train_0892": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 72,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 1,
+    "subcluster": "G02_c08"
+  },
+  "train_0893": {
+    "group": "G07",
+    "eo_count": 8,
+    "ir_count": 4,
+    "cats": {
+      "crack_impact": 1
+    },
+    "fold": 1,
+    "subcluster": "G07_c08"
+  },
+  "train_0894": {
+    "group": "G04",
+    "eo_count": 8,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 2,
+      "hs_module_crack": 1
+    },
+    "fold": 0,
+    "subcluster": "G04_c23"
+  },
+  "train_0895": {
+    "group": "G01",
+    "eo_count": 11,
+    "ir_count": 10,
+    "cats": {
+      "crack_surface": 1
+    },
+    "fold": 2,
+    "subcluster": "G01_c16"
+  },
+  "train_0896": {
+    "group": "G04",
+    "eo_count": 5,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 1
+    },
+    "fold": 3,
+    "subcluster": "G04_c12"
+  },
+  "train_0897": {
+    "group": "G01",
+    "eo_count": 5,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G01_c12"
+  },
+  "train_0898": {
+    "group": "G01",
+    "eo_count": 11,
+    "ir_count": 10,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G01_c10"
+  },
+  "train_0899": {
+    "group": "G10",
+    "eo_count": 9,
+    "ir_count": 7,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G10_all"
+  },
+  "train_0900": {
+    "group": "G08",
+    "eo_count": 89,
+    "ir_count": 66,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G08_all"
+  },
+  "train_0901": {
+    "group": "G04",
+    "eo_count": 5,
+    "ir_count": 10,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_cell_crack": 1
+    },
+    "fold": 0,
+    "subcluster": "G04_c05"
+  },
+  "train_0902": {
+    "group": "G10",
+    "eo_count": 9,
+    "ir_count": 9,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G10_all"
+  },
+  "train_0903": {
+    "group": "G07",
+    "eo_count": 3,
+    "ir_count": 6,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G07_c07"
+  },
+  "train_0904": {
+    "group": "G07",
+    "eo_count": 3,
+    "ir_count": 4,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G07_c12"
+  },
+  "train_0905": {
+    "group": "G04",
+    "eo_count": 5,
+    "ir_count": 10,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G04_c20"
+  },
+  "train_0906": {
+    "group": "G04",
+    "eo_count": 10,
+    "ir_count": 10,
+    "cats": {
+      "crack_conductive": 2,
+      "hs_module_crack": 1
+    },
+    "fold": 3,
+    "subcluster": "G04_c17"
+  },
+  "train_0907": {
+    "group": "G02",
+    "eo_count": 88,
+    "ir_count": 72,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 0,
+    "subcluster": "G02_c21"
+  },
+  "train_0908": {
+    "group": "G04",
+    "eo_count": 8,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 1
+    },
+    "fold": 2,
+    "subcluster": "G04_c00"
+  },
+  "train_0909": {
+    "group": "G04",
+    "eo_count": 4,
+    "ir_count": 9,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G04_c08"
+  },
+  "train_0910": {
+    "group": "G04",
+    "eo_count": 6,
+    "ir_count": 10,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_cell_crack": 1
+    },
+    "fold": 2,
+    "subcluster": "G04_c18"
+  },
+  "train_0911": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 96,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 3,
+    "subcluster": "G02_c11"
+  },
+  "train_0912": {
+    "group": "G03",
+    "eo_count": 24,
+    "ir_count": 21,
+    "cats": {
+      "hs_diode_string": 2
+    },
+    "fold": 1,
+    "subcluster": "G03_c04"
+  },
+  "train_0913": {
+    "group": "G04",
+    "eo_count": 8,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 1
+    },
+    "fold": 3,
+    "subcluster": "G04_c11"
+  },
+  "train_0914": {
+    "group": "G01",
+    "eo_count": 8,
+    "ir_count": 4,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G01_c00"
+  },
+  "train_0915": {
+    "group": "G07",
+    "eo_count": 5,
+    "ir_count": 4,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G07_c01"
+  },
+  "train_0916": {
+    "group": "G11",
+    "eo_count": 20,
+    "ir_count": 16,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G11_all"
+  },
+  "train_0917": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 88,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 2,
+    "subcluster": "G02_c03"
+  },
+  "train_0918": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 72,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 0,
+    "subcluster": "G02_c17"
+  },
+  "train_0919": {
+    "group": "G01",
+    "eo_count": 8,
+    "ir_count": 3,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G01_c02"
+  },
+  "train_0920": {
+    "group": "G04",
+    "eo_count": 5,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 1
+    },
+    "fold": 3,
+    "subcluster": "G04_c12"
+  },
+  "train_0921": {
+    "group": "G04",
+    "eo_count": 5,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 1
+    },
+    "fold": 3,
+    "subcluster": "G04_c12"
+  },
+  "train_0922": {
+    "group": "G01",
+    "eo_count": 10,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G01_c08"
+  },
+  "train_0923": {
+    "group": "G04",
+    "eo_count": 8,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 1
+    },
+    "fold": 2,
+    "subcluster": "G04_c00"
+  },
+  "train_0924": {
+    "group": "G10",
+    "eo_count": 9,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G10_all"
+  },
+  "train_0925": {
+    "group": "G10",
+    "eo_count": 11,
+    "ir_count": 9,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G10_all"
+  },
+  "train_0926": {
+    "group": "G04",
+    "eo_count": 8,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 1
+    },
+    "fold": 2,
+    "subcluster": "G04_c00"
+  },
+  "train_0927": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 88,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 2,
+    "subcluster": "G02_c03"
+  },
+  "train_0928": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 64,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 2,
+    "subcluster": "G02_c07"
+  },
+  "train_0929": {
+    "group": "G04",
+    "eo_count": 5,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G04_c01"
+  },
+  "train_0930": {
+    "group": "G10",
+    "eo_count": 6,
+    "ir_count": 6,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G10_all"
+  },
+  "train_0931": {
+    "group": "G10",
+    "eo_count": 11,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G10_all"
+  },
+  "train_0932": {
+    "group": "G04",
+    "eo_count": 5,
+    "ir_count": 10,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G04_c03"
+  },
+  "train_0933": {
+    "group": "G01",
+    "eo_count": 11,
+    "ir_count": 10,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G01_c10"
+  },
+  "train_0934": {
+    "group": "G04",
+    "eo_count": 5,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 2
+    },
+    "fold": 2,
+    "subcluster": "G04_c15"
+  },
+  "train_0935": {
+    "group": "G04",
+    "eo_count": 10,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 2,
+      "hs_module_crack": 1
+    },
+    "fold": 1,
+    "subcluster": "G04_c02"
+  },
+  "train_0936": {
+    "group": "G07",
+    "eo_count": 8,
+    "ir_count": 4,
+    "cats": {
+      "crack_impact": 1
+    },
+    "fold": 1,
+    "subcluster": "G07_c08"
+  },
+  "train_0937": {
+    "group": "G03",
+    "eo_count": 32,
+    "ir_count": 18,
+    "cats": {
+      "hs_diode_string": 2
+    },
+    "fold": 0,
+    "subcluster": "G03_c00"
+  },
+  "train_0938": {
+    "group": "G11",
+    "eo_count": 20,
+    "ir_count": 17,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G11_all"
+  },
+  "train_0939": {
+    "group": "G04",
+    "eo_count": 6,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 2,
+      "hs_module_crack": 1
+    },
+    "fold": 0,
+    "subcluster": "G04_c16"
+  },
+  "train_0940": {
+    "group": "G04",
+    "eo_count": 8,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 1
+    },
+    "fold": 2,
+    "subcluster": "G04_c00"
+  },
+  "train_0941": {
+    "group": "G02",
+    "eo_count": 48,
+    "ir_count": 32,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G02_c19"
+  },
+  "train_0942": {
+    "group": "G02",
+    "eo_count": 80,
+    "ir_count": 64,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 1,
+    "subcluster": "G02_c06"
+  },
+  "train_0943": {
+    "group": "G01",
+    "eo_count": 6,
+    "ir_count": 3,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G01_c00"
+  },
+  "train_0944": {
+    "group": "G01",
+    "eo_count": 5,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G01_c12"
+  },
+  "train_0945": {
+    "group": "G04",
+    "eo_count": 8,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 1
+    },
+    "fold": 2,
+    "subcluster": "G04_c00"
+  },
+  "train_0946": {
+    "group": "G09",
+    "eo_count": 90,
+    "ir_count": 90,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G09_all"
+  },
+  "train_0947": {
+    "group": "G01",
+    "eo_count": 5,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G01_c06"
+  },
+  "train_0948": {
+    "group": "G10",
+    "eo_count": 8,
+    "ir_count": 9,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G10_all"
+  },
+  "train_0949": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 96,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 2,
+    "subcluster": "G02_c00"
+  },
+  "train_0950": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 72,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 1,
+    "subcluster": "G02_c08"
+  },
+  "train_0951": {
+    "group": "G04",
+    "eo_count": 10,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 2,
+      "hs_module_crack": 1
+    },
+    "fold": 1,
+    "subcluster": "G04_c02"
+  },
+  "train_0952": {
+    "group": "G02",
+    "eo_count": 72,
+    "ir_count": 56,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 3,
+    "subcluster": "G02_c12"
+  },
+  "train_0953": {
+    "group": "G02",
+    "eo_count": 48,
+    "ir_count": 32,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G02_c19"
+  },
+  "train_0954": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 96,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 0,
+    "subcluster": "G02_c09"
+  },
+  "train_0955": {
+    "group": "G09",
+    "eo_count": 90,
+    "ir_count": 84,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G09_all"
+  },
+  "train_0956": {
+    "group": "G04",
+    "eo_count": 8,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 1
+    },
+    "fold": 2,
+    "subcluster": "G04_c00"
+  },
+  "train_0957": {
+    "group": "G04",
+    "eo_count": 12,
+    "ir_count": 10,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G04_c22"
+  },
+  "train_0958": {
+    "group": "G02",
+    "eo_count": 56,
+    "ir_count": 40,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 3,
+    "subcluster": "G02_c04"
+  },
+  "train_0959": {
+    "group": "G01",
+    "eo_count": 5,
+    "ir_count": 4,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G01_c14"
+  },
+  "train_0960": {
+    "group": "G04",
+    "eo_count": 8,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 1
+    },
+    "fold": 2,
+    "subcluster": "G04_c00"
+  },
+  "train_0961": {
+    "group": "G04",
+    "eo_count": 6,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G04_c21"
+  },
+  "train_0962": {
+    "group": "G01",
+    "eo_count": 10,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G01_c08"
+  },
+  "train_0963": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 72,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 0,
+    "subcluster": "G02_c13"
+  },
+  "train_0964": {
+    "group": "G09",
+    "eo_count": 90,
+    "ir_count": 84,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G09_all"
+  },
+  "train_0965": {
+    "group": "G01",
+    "eo_count": 10,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G01_c01"
+  },
+  "train_0966": {
+    "group": "G11",
+    "eo_count": 22,
+    "ir_count": 18,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G11_all"
+  },
+  "train_0967": {
+    "group": "G04",
+    "eo_count": 10,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 2,
+      "hs_module_crack": 1
+    },
+    "fold": 1,
+    "subcluster": "G04_c02"
+  },
+  "train_0968": {
+    "group": "G07",
+    "eo_count": 6,
+    "ir_count": 6,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G07_c02"
+  },
+  "train_0969": {
+    "group": "G07",
+    "eo_count": 6,
+    "ir_count": 6,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G07_c09"
+  },
+  "train_0970": {
+    "group": "G01",
+    "eo_count": 11,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G01_c17"
+  },
+  "train_0971": {
+    "group": "G01",
+    "eo_count": 5,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G01_c12"
+  },
+  "train_0972": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 98,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 3,
+    "subcluster": "G02_c11"
+  },
+  "train_0973": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 96,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 2,
+    "subcluster": "G02_c00"
+  },
+  "train_0974": {
+    "group": "G10",
+    "eo_count": 9,
+    "ir_count": 9,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G10_all"
+  },
+  "train_0975": {
+    "group": "G04",
+    "eo_count": 10,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 2,
+      "hs_module_crack": 1
+    },
+    "fold": 1,
+    "subcluster": "G04_c02"
+  },
+  "train_0976": {
+    "group": "G01",
+    "eo_count": 11,
+    "ir_count": 9,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G01_c09"
+  },
+  "train_0977": {
+    "group": "G01",
+    "eo_count": 5,
+    "ir_count": 3,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G01_c02"
+  },
+  "train_0978": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 96,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 3,
+    "subcluster": "G02_c11"
+  },
+  "train_0979": {
+    "group": "G09",
+    "eo_count": 90,
+    "ir_count": 84,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G09_all"
+  },
+  "train_0980": {
+    "group": "G01",
+    "eo_count": 10,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G01_c23"
+  },
+  "train_0981": {
+    "group": "G01",
+    "eo_count": 11,
+    "ir_count": 9,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G01_c10"
+  },
+  "train_0982": {
+    "group": "G10",
+    "eo_count": 12,
+    "ir_count": 12,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G10_all"
+  },
+  "train_0983": {
+    "group": "G04",
+    "eo_count": 4,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G04_c08"
+  },
+  "train_0984": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 96,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 0,
+    "subcluster": "G02_c09"
+  },
+  "train_0985": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 96,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 3,
+    "subcluster": "G02_c11"
+  },
+  "train_0986": {
+    "group": "G01",
+    "eo_count": 11,
+    "ir_count": 10,
+    "cats": {
+      "crack_surface": 1
+    },
+    "fold": 2,
+    "subcluster": "G01_c16"
+  },
+  "train_0987": {
+    "group": "G01",
+    "eo_count": 5,
+    "ir_count": 9,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G01_c15"
+  },
+  "train_0988": {
+    "group": "G10",
+    "eo_count": 9,
+    "ir_count": 6,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G10_all"
+  },
+  "train_0989": {
+    "group": "G07",
+    "eo_count": 6,
+    "ir_count": 6,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G07_c00"
+  },
+  "train_0990": {
+    "group": "G10",
+    "eo_count": 12,
+    "ir_count": 11,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G10_all"
+  },
+  "train_0991": {
+    "group": "G02",
+    "eo_count": 48,
+    "ir_count": 32,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G02_c19"
+  },
+  "train_0992": {
+    "group": "G01",
+    "eo_count": 11,
+    "ir_count": 10,
+    "cats": {
+      "crack_surface": 1
+    },
+    "fold": 2,
+    "subcluster": "G01_c16"
+  },
+  "train_0993": {
+    "group": "G02",
+    "eo_count": 56,
+    "ir_count": 40,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 3,
+    "subcluster": "G02_c04"
+  },
+  "train_0994": {
+    "group": "G01",
+    "eo_count": 5,
+    "ir_count": 4,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G01_c14"
+  },
+  "train_0995": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 96,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 3,
+    "subcluster": "G02_c11"
+  },
+  "train_0996": {
+    "group": "G04",
+    "eo_count": 8,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 2,
+      "hs_module_crack": 1
+    },
+    "fold": 0,
+    "subcluster": "G04_c23"
+  },
+  "train_0997": {
+    "group": "G01",
+    "eo_count": 10,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G01_c11"
+  },
+  "train_0998": {
+    "group": "G04",
+    "eo_count": 4,
+    "ir_count": 3,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G04_c08"
+  },
+  "train_0999": {
+    "group": "G01",
+    "eo_count": 11,
+    "ir_count": 10,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G01_c09"
+  },
+  "train_1000": {
+    "group": "G04",
+    "eo_count": 8,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 1
+    },
+    "fold": 2,
+    "subcluster": "G04_c00"
+  },
+  "train_1001": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 72,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 1,
+    "subcluster": "G02_c08"
+  },
+  "train_1002": {
+    "group": "G10",
+    "eo_count": 9,
+    "ir_count": 9,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G10_all"
+  },
+  "train_1003": {
+    "group": "G10",
+    "eo_count": 10,
+    "ir_count": 9,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G10_all"
+  },
+  "train_1004": {
+    "group": "G11",
+    "eo_count": 23,
+    "ir_count": 18,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G11_all"
+  },
+  "train_1005": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 88,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 2,
+    "subcluster": "G02_c03"
+  },
+  "train_1006": {
+    "group": "G04",
+    "eo_count": 18,
+    "ir_count": 10,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G04_c07"
+  },
+  "train_1007": {
+    "group": "G01",
+    "eo_count": 5,
+    "ir_count": 9,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G01_c06"
+  },
+  "train_1008": {
+    "group": "G04",
+    "eo_count": 4,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G04_c09"
+  },
+  "train_1009": {
+    "group": "G08",
+    "eo_count": 90,
+    "ir_count": 69,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G08_all"
+  },
+  "train_1010": {
+    "group": "G04",
+    "eo_count": 6,
+    "ir_count": 6,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G04_c19"
+  },
+  "train_1011": {
+    "group": "G04",
+    "eo_count": 6,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 1
+    },
+    "fold": 3,
+    "subcluster": "G04_c12"
+  },
+  "train_1012": {
+    "group": "G01",
+    "eo_count": 5,
+    "ir_count": 4,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G01_c04"
+  },
+  "train_1013": {
+    "group": "G07",
+    "eo_count": 6,
+    "ir_count": 6,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G07_c00"
+  },
+  "train_1014": {
+    "group": "G04",
+    "eo_count": 9,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 2,
+      "hs_module_crack": 1
+    },
+    "fold": 0,
+    "subcluster": "G04_c14"
+  },
+  "train_1015": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 96,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 2,
+    "subcluster": "G02_c00"
+  },
+  "train_1016": {
+    "group": "G01",
+    "eo_count": 10,
+    "ir_count": 9,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G01_c22"
+  },
+  "train_1017": {
+    "group": "G01",
+    "eo_count": 5,
+    "ir_count": 4,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G01_c04"
+  },
+  "train_1018": {
+    "group": "G04",
+    "eo_count": 4,
+    "ir_count": 7,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G04_c04"
+  },
+  "train_1019": {
+    "group": "G11",
+    "eo_count": 15,
+    "ir_count": 12,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G11_all"
+  },
+  "train_1020": {
+    "group": "G04",
+    "eo_count": 8,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 1
+    },
+    "fold": 2,
+    "subcluster": "G04_c00"
+  },
+  "train_1021": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 89,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 2,
+    "subcluster": "G02_c03"
+  },
+  "train_1022": {
+    "group": "G05",
+    "eo_count": 29,
+    "ir_count": 40,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G05_all"
+  },
+  "train_1023": {
+    "group": "G09",
+    "eo_count": 90,
+    "ir_count": 90,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G09_all"
+  },
+  "train_1024": {
+    "group": "G07",
+    "eo_count": 3,
+    "ir_count": 3,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G07_c16"
+  },
+  "train_1025": {
+    "group": "G01",
+    "eo_count": 5,
+    "ir_count": 5,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G01_c15"
+  },
+  "train_1026": {
+    "group": "G01",
+    "eo_count": 5,
+    "ir_count": 4,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G01_c04"
+  },
+  "train_1027": {
+    "group": "G10",
+    "eo_count": 11,
+    "ir_count": 11,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G10_all"
+  },
+  "train_1028": {
+    "group": "G01",
+    "eo_count": 8,
+    "ir_count": 6,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G01_c07"
+  },
+  "train_1029": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 96,
+    "cats": {
+      "hs_hidden_elec": 1
+    },
+    "fold": 3,
+    "subcluster": "G02_c11"
+  },
+  "train_1030": {
+    "group": "G04",
+    "eo_count": 10,
+    "ir_count": 10,
+    "cats": {
+      "crack_conductive": 2,
+      "hs_module_crack": 1
+    },
+    "fold": 3,
+    "subcluster": "G04_c17"
+  },
+  "train_1031": {
+    "group": "G04",
+    "eo_count": 9,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 2,
+      "hs_module_crack": 1
+    },
+    "fold": 0,
+    "subcluster": "G04_c14"
+  },
+  "train_1032": {
+    "group": "G09",
+    "eo_count": 90,
+    "ir_count": 78,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G09_all"
+  },
+  "train_1033": {
+    "group": "G04",
+    "eo_count": 12,
+    "ir_count": 10,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G04_c22"
+  },
+  "train_1034": {
+    "group": "G04",
+    "eo_count": 8,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 2,
+      "hs_module_crack": 1
+    },
+    "fold": 0,
+    "subcluster": "G04_c23"
+  },
+  "train_1035": {
+    "group": "G04",
+    "eo_count": 10,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 2,
+      "hs_module_crack": 1
+    },
+    "fold": 1,
+    "subcluster": "G04_c02"
+  },
+  "train_1036": {
+    "group": "G01",
+    "eo_count": 8,
+    "ir_count": 4,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G01_c03"
+  },
+  "train_1037": {
+    "group": "G04",
+    "eo_count": 6,
+    "ir_count": 7,
+    "cats": {},
+    "fold": 3,
+    "subcluster": "G04_c09"
+  },
+  "train_1038": {
+    "group": "G04",
+    "eo_count": 4,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 1
+    },
+    "fold": 2,
+    "subcluster": "G04_c15"
+  },
+  "train_1039": {
+    "group": "G05",
+    "eo_count": 32,
+    "ir_count": 32,
+    "cats": {},
+    "fold": 1,
+    "subcluster": "G05_all"
+  },
+  "train_1040": {
+    "group": "G02",
+    "eo_count": 96,
+    "ir_count": 72,
+    "cats": {
+      "hs_cell_crack": 1
+    },
+    "fold": 1,
+    "subcluster": "G02_c08"
+  },
+  "train_1041": {
+    "group": "G04",
+    "eo_count": 8,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 1
+    },
+    "fold": 2,
+    "subcluster": "G04_c00"
+  },
+  "train_1042": {
+    "group": "G04",
+    "eo_count": 5,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 1
+    },
+    "fold": 3,
+    "subcluster": "G04_c12"
+  },
+  "train_1043": {
+    "group": "G04",
+    "eo_count": 8,
+    "ir_count": 8,
+    "cats": {
+      "crack_conductive": 1,
+      "hs_module_crack": 1
+    },
+    "fold": 2,
+    "subcluster": "G04_c00"
+  },
+  "train_1044": {
+    "group": "G12",
+    "eo_count": 66,
+    "ir_count": 66,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G12_all"
+  },
+  "train_1045": {
+    "group": "G01",
+    "eo_count": 5,
+    "ir_count": 8,
+    "cats": {},
+    "fold": 2,
+    "subcluster": "G01_c01"
+  },
+  "train_1046": {
+    "group": "G10",
+    "eo_count": 4,
+    "ir_count": 4,
+    "cats": {},
+    "fold": 0,
+    "subcluster": "G10_all"
+  }
+}

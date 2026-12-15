@@ -1,0 +1,14 @@
+# Google Colab (Linux + NVIDIA CUDA) Python Dependencies
+# PyTorch & torchvision are pre-installed on Google Colab; install remaining vision/tabular libs below.
+ultralytics>=8.3.0
+lightgbm>=4.5.0
+catboost>=1.2.5
+shapely>=2.0.0
+scikit-learn>=1.5.0
+opencv-python-headless>=4.9.0
+pandas>=2.1.0
+numpy>=1.26.0
+scipy>=1.11.0
+Pillow>=10.0.0
+tqdm>=4.66.0
+PyYAML>=6.0

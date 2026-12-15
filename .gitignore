@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*$py.class
+report/
+技術報告草稿.md
+synthetic_data/
+weights/*.pt
+weights/*.pkl
+synthetic_data_2x2/images/
+synthetic_data_2x2/labels/
+repro_train_outputs/
+*.tmp
+.ipynb_checkpoints/

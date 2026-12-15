@@ -1,0 +1,53 @@
+{
+  "mode": "full",
+  "backend": "rocm",
+  "elapsed_sec": 1606.36,
+  "out_file": "verified_submission/repro_local_9070xt.json",
+  "out_sha256": "4e725ef927e4ea10998bb47d0862d508b12c09985d4d30dd5e01b5e61333ddab",
+  "counts": {
+    "solar_panel": 63024,
+    "crack": 54,
+    "hotspot": 1297
+  },
+  "dense_keys_count": 233,
+  "h0plus_modes": {
+    "upgraded_pseudo": 187,
+    "kept_sparse_gray": 475,
+    "fallback_parent_unmatched_hs_safe1to1": 13,
+    "upgraded_dense_gray": 21
+  },
+  "tail_pruned": 102,
+  "checker_exit": 0,
+  "checker_stdout": [
+    "格式檢查通過：評分程式會接受這個檔案。",
+    "  檔案大小    6.51 MB（上限 50 MB）",
+    "  影像        1392 / 1392 張",
+    "  物件        64375 個（solar_panel 63024、hotspot 1297、crack 54）",
+    "通過格式檢查只代表可以被正常評分，不代表分數高低。"
+  ],
+  "compare_against": "verified_submission/sub_1204_S3_polish1536_safe1to1_pruneTail85_EOpure_c09.json",
+  "compare_against_sha256": "4e725ef927e4ea10998bb47d0862d508b12c09985d4d30dd5e01b5e61333ddab",
+  "parity": {
+    "n_images_compared": 1392,
+    "exact_total_obj_count_images": 1392,
+    "hotspot": {
+      "repro": 1297,
+      "ref": 1297,
+      "matched_iou50": 1297,
+      "matched_iou95": 1297
+    },
+    "solar_panel": {
+      "repro": 63024,
+      "ref": 63024,
+      "matched_iou50": 63024,
+      "matched_iou95": 63024
+    },
+    "crack": {
+      "repro": 54,
+      "ref": 54,
+      "matched_iou50": 54
+    },
+    "n_hotspot_diff_images": 0,
+    "hotspot_diff_images_sample": []
+  }
+}

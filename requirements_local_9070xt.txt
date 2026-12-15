@@ -1,0 +1,17 @@
+# Local Windows + AMD Radeon RX 9070 XT (ROCm 7.2.1) Verified Environment
+# Tested Python: 3.12.10 (Windows 64-bit)
+# Note: torch==2.9.1+rocm7.2.1 & torchvision==0.24.1+rocm7.2.1 are installed via AMD ROCm PyTorch wheel index.
+torch==2.9.1+rocm7.2.1
+torchvision==0.24.1+rocm7.2.1
+ultralytics==8.4.218
+lightgbm==4.7.0
+catboost==1.2.10
+shapely==2.2.0
+scikit-learn==1.9.1
+opencv-python==5.1.0.95
+pandas==3.1.1
+numpy==2.5.5
+scipy==1.18.1
+Pillow==13.0.0
+tqdm==4.70.1
+PyYAML==6.0.4

@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-12",
+  "environment": "Google Colab Pro (Linux)",
+  "pytorch_version": "2.14.1+cu130",
+  "cuda_version": "13.0",
+  "gpu_device": "Tesla T4",
+  "mode": "smoke_10eo_10ir",
+  "backend": "cuda",
+  "elapsed_sec": 130.79,
+  "peak_gpu_allocated_mb": 9385.6,
+  "peak_gpu_reserved_mb": 9434.0,
+  "out_file": "/content/smoke_colab_t4.json",
+  "out_sha256": "7f0953ba4f1b6a32c739c9b455c4424ab9a9fd7e105251606331d5775b566191",
+  "counts": {
+    "solar_panel": 693,
+    "hotspot": 11
+  },
+  "dense_keys_count": 2,
+  "h0plus_modes": {
+    "upgraded_pseudo": 2,
+    "kept_sparse_gray": 8
+  },
+  "tail_pruned": 0,
+  "compare_against_sha256": "4e725ef927e4ea10998bb47d0862d508b12c09985d4d30dd5e01b5e61333ddab",
+  "parity": {
+    "n_images_compared": 20,
+    "exact_total_obj_count_images": 20,
+    "hotspot": {
+      "repro": 11,
+      "ref": 11,
+      "matched_iou50": 11,
+      "matched_iou95": 11
+    },
+    "solar_panel": {
+      "repro": 693,
+      "ref": 693,
+      "matched_iou50": 693,
+      "matched_iou95": 693
+    },
+    "crack": {
+      "repro": 0,
+      "ref": 0,
+      "matched_iou50": 0
+    },
+    "n_hotspot_diff_images": 0
+  }
+}
